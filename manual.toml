@@ -49,3 +49,121 @@ exclude_repos = []
 # GitHub logins to never report as maintainers (bots, former maintainers...).
 [maintainers_ignore]
 logins = []
+
+# ---------------------------------------------------------------- rtd_inventory.py
+[rtd]
+# Hostnames under these domains are enumerated from certificate-transparency logs (crt.sh)
+# and checked for Read the Docs hosting.
+apex_domains = [
+  "jupyter.org",
+  "ipython.org",
+  "jupyterbook.org",
+  "executablebooks.org",
+  "mybinder.org",
+  "jupyterlite.org",
+  "voila.dev",
+]
+# Extra starting points for the project <-> admin spider (RTD slugs).
+seed_slugs = [
+  "voila",
+  "jupyterlite",
+  "jupyterlite-sphinx",
+  "jupyterlite-pyodide-kernel",
+  "jupyter-book",
+  "jupyterbook",
+  "nbclient",
+  "traitlets",
+  "ipyparallel",
+  "jupyter-sphinx",
+  "jupyterlab-git",
+  "nbviewer",
+  "jupyter-console",
+  "jupyter-kernel-test",
+  "jupyterhub-kubespawner",
+  "kubespawner",
+  "ldapauthenticator",
+  "jupyterhub-ldapauthenticator",
+  "batchspawner",
+  "wrapspawner",
+  "jupyterhub-systemdspawner",
+  "jupyterhub-idle-culler",
+  "configurable-http-proxy",
+  "jupyter-events",
+  "jupyter-server-terminals",
+  "jupyter-server-fileid",
+  "jupyter-ydoc",
+  "jupyter-collaboration",
+  "ipyleaflet",
+  "widgetsnbextension",
+  "xeus-python",
+  "xeus-cling",
+  "xeus-sqlite",
+  "xeus-zmq",
+  "xeus-cpp",
+  "jupyter-lsp",
+  "myst-nb",
+  "sphinx-book-theme",
+  "sphinx-design",
+  "sphinx-copybutton",
+  "sphinx-togglebutton",
+  "sphinx-thebe",
+  "thebe",
+  "jupyter-cache",
+  "sphinx-tabs",
+  "mdit-py-plugins",
+  "markdown-it-py",
+  "sphinx-comments",
+  "sphinx-panels",
+  "sphinx-external-toc",
+  "sphinx-exercise",
+  "sphinx-proof",
+  "sphinx-jupyterbook-latex",
+  "myst-parser",
+  "nbgitpuller",
+  "jupyter-releaser",
+  "jupyter-scheduler",
+  "jupyter-ai",
+  "jupyterlab-pygments",
+  "jupyter-packaging",
+  "jupyter-telemetry",
+  "nbclassic",
+  "notebook-shim",
+  "comm",
+  "nbdime",
+  "jupyter-server-mathjax",
+  "jupyterhub-nativeauthenticator",
+  "jupyterhub-firstuseauthenticator",
+  "jupyterhub-ltiauthenticator",
+  "ltiauthenticator",
+  "jupyterhub-yarnspawner",
+  "jupyter-resource-usage",
+  "jupyterlab-tour",
+  "pythreejs",
+  "ipydatawidgets",
+  "ipywidgets-docs",
+  "jupyter-widgets",
+  "jupyterlab-extension-examples",
+  "jupyter-kernel-gateway",
+  "jupyter-docprovider",
+  "jupyverse",
+  "jupyter-repo2docker",
+  "binderhub-service",
+  "repo2docker-action",
+  "jupyter-builder",
+  "voila-dashboards",
+  "jupyterlab-blockly",
+  "jupyterlab-variableinspector",
+  "jupyterlab-execute-time",
+  "jupytext",
+  "papermill-docs",
+]
+# Same as [rtd_overrides] values: always treat these slugs as in scope.
+extra_slugs = []
+# RTD tags whose projects are candidates (kept only if they match the scope rules).
+tags = ["jupyter", "jupyterlab", "ipython"]
+# Slugs never to report.
+ignore_slugs = []
+
+# Renamed GitHub orgs (old name as still recorded on RTD -> current name).
+[rtd.org_aliases]
+"executablebookproject" = "executablebooks"
