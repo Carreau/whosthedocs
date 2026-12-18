@@ -21,7 +21,8 @@ Usage:  ./rtd_inventory.py [--manual manual.toml] [--refresh]
 Outputs: data/rtd.json, RTD.md
 
 Read the Docs rate-limits anonymous clients hard (~20 req/min). The first full run takes a
-while; responses are cached for 7 days in .cache/rtd, so interrupted runs resume where they stopped.
+while; responses are cached (--ttl-days, default 7) in .cache/rtd, so interrupted runs resume
+where they stopped. In CI, .github/workflows/rtd-inventory.yml runs hourly with --budget 5.
 """
 from __future__ import annotations
 
@@ -57,6 +58,8 @@ _throttle_lock = threading.Lock()
 _last_api_call = [0.0]
 API_MIN_INTERVAL = 3.0  # seconds between any two readthedocs.org calls (anonymous access is rate limited)
 FAILED: list[str] = []
+DEFERRED: list[str] = []  # uncached RTD URLs skipped because the --budget was spent
+_budget_lock = threading.Lock()
 
 
 def rtd_host(url: str) -> bool:
@@ -71,12 +74,20 @@ def throttle(url: str):
         _last_api_call[0] = time.time()
 
 
-def fetch(url: str, method: str = "GET", ttl: float = 86400 * 7):
-    """Cached HTTP. Returns (status, body_text, headers_dict). HEAD does not follow redirects."""
+def fetch(url: str, method: str = "GET", ttl: float | None = None):
+    """Cached HTTP. Returns (status, body_text, headers_dict). HEAD does not follow redirects.
+    Status -1 means "deferred": not in cache and the --budget of RTD requests is spent."""
+    ttl = ttl if ttl is not None else args.ttl_days * 86400
     key = CACHE / (hashlib.sha1(f"{method} {url}".encode()).hexdigest() + ".json")
     if key.exists() and not args.refresh and time.time() - key.stat().st_mtime < ttl:
         d = json.loads(key.read_text())
         return d["status"], d["body"], d["headers"]
+    if rtd_host(url) and args.budget is not None:
+        with _budget_lock:
+            if args.budget <= 0:
+                DEFERRED.append(url)
+                return -1, "", {}
+            args.budget -= 1
 
     class NoRedirect(urllib.request.HTTPRedirectHandler):
         def redirect_request(self, *a, **k):
@@ -108,7 +119,7 @@ def fetch(url: str, method: str = "GET", ttl: float = 86400 * 7):
             status, body = 0, repr(e)
             time.sleep(2 ** attempt); continue
         break
-    headers = {k.lower(): v for k, v in headers.items()}
+    headers = {k.lower(): v for k, v in headers.items() if k.lower() not in ("set-cookie", "cookie")}
     if method != "HEAD" and (status == 0 or status == 429 or status >= 500):
         FAILED.append(f"{status} {url}")
     if status and (method == "HEAD" or (status < 500 and status != 429)):
@@ -142,6 +153,7 @@ def host_of(url: str | None) -> str:
 # ------------------------------------------------------------------ RTD
 def project(slug: str) -> dict | None:
     st, d = getjson(f"{API}/{slug}/")
+    if st == -1: return {"_pending": True}
     return d if st == 200 and isinstance(d, dict) and "slug" in d else None
 
 
@@ -154,6 +166,7 @@ def docs_site(slug: str) -> dict | None:
     """Fetch the built docs (CDN-served, not rate limited like the RTD app) and collect the GitHub
     repos they link to, plus the host they are finally served from. None if nothing is published."""
     st, body, h = fetch(f"https://{slug}.readthedocs.io/")
+    if st == -1: return {"pending": True, "repos": [], "host": ""}
     if st != 200: return None
     return {"repos": sorted({f"{o}/{r}".lower().removesuffix(".git") for o, r in GH_LINK.findall(body)}),
             "host": h.get("x-rtd-domain") or ""}
@@ -161,6 +174,7 @@ def docs_site(slug: str) -> dict | None:
 
 def last_build(slug: str) -> dict | None:
     st, d = getjson(f"{API}/{slug}/builds/?limit=1")
+    if st == -1: return {"pending": True}
     if st == 200 and d and d.get("results"):
         b = d["results"][0]
         return {"date": (b.get("finished") or b.get("created") or "")[:10], "success": b.get("success"),
@@ -190,7 +204,8 @@ def tag_projects(tag: str) -> set[str]:
 
 # ------------------------------------------------------------------ domains
 def ct_hostnames(apex: str) -> set[str]:
-    st, body, _ = fetch(f"https://crt.sh/?q={urllib.parse.quote('%.' + apex)}&output=json", ttl=86400 * 30)
+    st, body, _ = fetch(f"https://crt.sh/?q={urllib.parse.quote('%.' + apex)}&output=json",
+                        ttl=max(30, args.ttl_days) * 86400)
     names = {apex}
     if st != 200:
         print(f"warn: crt.sh {apex} -> {st} (rerun later, crt.sh is flaky)", file=sys.stderr)
@@ -229,6 +244,10 @@ def main():
     ap.add_argument("--out", default=str(ROOT / "data"))
     ap.add_argument("--refresh", action="store_true", help="ignore the disk cache")
     ap.add_argument("--jobs", type=int, default=6)
+    ap.add_argument("--budget", type=int, default=None,
+                    help="max uncached Read the Docs requests this run (for small hourly CI runs); "
+                         "the rest is deferred to the next run thanks to the cache")
+    ap.add_argument("--ttl-days", type=float, default=7, help="how long cached responses stay fresh")
     ap.add_argument("--rounds", type=int, default=3,
                     help="spider depth: admins of in-scope projects -> their other projects -> ...")
     args = ap.parse_args()
@@ -274,6 +293,7 @@ def main():
     users_done: set[str] = set()
     kept: dict[str, dict] = {}
     rejected: dict[str, str] = {}
+    pending: set[str] = set()
     rnd = 0
     while candidates - seen and rnd < args.rounds:
         rnd += 1
@@ -284,18 +304,23 @@ def main():
         def plausible(sl):
             if sl in forced or any(k in sl for k in SLUG_HINTS): return True
             pg = pages[sl]
-            if pg is None: return False
+            if pg is None or pg.get("pending"): return False
             if not pg["repos"]: return True  # docs link no repo at all: can't tell, ask the API
             dh = pg["host"]
             return (any(norm_repo(r) in extra or norm_repo(r).split("/")[0] in orgs for r in pg["repos"])
                     or any(dh == a or dh.endswith("." + a) for a in apexes))
         for sl in batch:
-            if not plausible(sl):
+            if (pages[sl] or {}).get("pending"):
+                pending.add(sl)  # not decided yet: next run
+            elif not plausible(sl):
                 rejected[sl] = ("pre-filter: no docs published" if pages[sl] is None else
                                 "pre-filter: docs link " + ", ".join(pages[sl]["repos"][:3]))
         todo = [sl for sl in batch if plausible(sl)]
         print(f"  {len(todo)} plausible after HTML pre-filter", file=sys.stderr)
-        projs = {sl: p for sl, p in zip(todo, pool.map(project, todo)) if p}
+        projs = {}
+        for sl, p in zip(todo, pool.map(project, todo)):
+            if p and p.get("_pending"): pending.add(sl)
+            elif p: projs[sl] = p
         # translations/subprojects can reference each other: resolve to a fixpoint
         changed = True
         while changed:
@@ -317,7 +342,7 @@ def main():
     # rejected projects may have become in scope via a translation discovered later
     for sl in [sl for sl in rejected if any(k in sl for k in SLUG_HINTS)]:
         p = project(sl)
-        if p and (why := in_scope(p, kept)):
+        if p and not p.get("_pending") and (why := in_scope(p, kept)):
             kept[sl] = {**p, "_why": why}; del rejected[sl]
 
     # 3. assemble
@@ -341,11 +366,15 @@ def main():
         })
     dangling = [d for d in domains if not d["project"]]
     out = Path(args.out); out.mkdir(exist_ok=True)
-    (out / "rtd.json").write_text(json.dumps({"generated": time.strftime("%Y-%m-%d"), "projects": rows,
-                                              "domains": domains, "rejected": rejected}, indent=1))
+    (out / "rtd.json").write_text(json.dumps({"generated": time.strftime("%Y-%m-%d"),
+                                              "pending_requests": len(set(DEFERRED)), "projects": rows,
+                                              "domains": domains, "rejected": rejected,
+                                              "pending_slugs": sorted(pending)}, indent=1))
     write_md(rows, domains, dangling, apexes)
     if FAILED:
         print(f"WARNING: {len(FAILED)} requests failed; rerun to fill the gaps:", *FAILED[:20], sep="\n  ", file=sys.stderr)
+    if DEFERRED:
+        print(f"budget spent: {len(set(DEFERRED))} RTD requests deferred to the next run", file=sys.stderr)
     print(f"done: {len(rows)} in-scope projects, {len(domains)} RTD domains "
           f"({len(dangling)} not served by any project), {len(rejected)} out-of-scope projects ignored",
           file=sys.stderr)
@@ -356,6 +385,8 @@ def write_md(rows, domains, dangling, apexes):
     L = ["# Read the Docs inventory", "",
          f"_Generated {time.strftime('%Y-%m-%d')} by `rtd_inventory.py` from public RTD data, "
          f"certificate-transparency logs and DNS. Raw data: `data/rtd.json`._", "",
+         *([f"**Partial crawl:** {len(set(DEFERRED))} Read the Docs requests are still pending; "
+            "the hourly job will keep filling this in.", ""] if DEFERRED else []),
          "## Who to ask", "",
          "RTD admins ranked by how many in-scope projects they can administer "
          "(RTD usernames, not necessarily GitHub logins). Any admin can add new admins.", "",
@@ -370,7 +401,8 @@ def write_md(rows, domains, dangling, apexes):
           "| project | docs | repo | admins | last build | in scope because |", "|---|---|---|---|---|---|"]
     for r in rows:
         lb = r["last_build"] or {}
-        build = f"{lb.get('date', '')}{'' if lb.get('success', True) else ' ✗'}" if lb else "never"
+        build = ("pending" if lb.get("pending") else
+                 f"{lb.get('date', '')}{'' if lb.get('success', True) else ' ✗'}" if lb else "never")
         rel = f" (tr. of {r['translation_of']})" if r["translation_of"] else (
               f" (sub of {r['subproject_of']})" if r["subproject_of"] else "")
         repo = norm_repo(r["repo"]) if "github.com" in (r["repo"] or "") else (r["repo"] or "")
