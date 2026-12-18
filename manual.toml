@@ -1,0 +1,51 @@
+# Manual inputs for whosthedocs.py. Everything here is merged with (and wins over)
+# what the script discovers automatically.
+
+[settings]
+# GitHub orgs to crawl completely.
+orgs = [
+  "jupyter",
+  "jupyterlab",
+  "jupyter-server",
+  "jupyterhub",
+  "jupyter-widgets",
+  "jupyter-xeus",
+  "jupyterlite",
+  "jupyter-lsp",
+  "voila-dashboards",
+  "ipython",
+  "jupyter-incubator",
+  "jupyter-governance",
+  "jupyter-book",
+  "executablebooks",
+  "binder-examples",
+  "jupytercon",
+]
+include_forks = false
+include_archived = true
+# Contributors with fewer commits than this are not reported as "inferred" maintainers.
+min_contributions = 20
+max_inferred = 5
+
+# Repos that live outside the orgs above but belong in the list.
+extra_repos = [
+  "mwouts/jupytext",
+  "nteract/papermill",
+]
+
+# Repos to drop from the list entirely.
+exclude_repos = []
+
+# Force-associate a repo with RTD slugs the auto-detection cannot find
+# (e.g. docs built from a different repo, or a slug never mentioned in the README).
+# "owner/repo" = ["rtd-slug", ...]
+[rtd_overrides]
+# "jupyter/notebook" = ["jupyter-notebook"]
+
+# Maintainers to add by hand (GitHub logins) for repos with no CODEOWNERS/MAINTAINERS.
+[maintainers_extra]
+# "jupyter/some-repo" = ["login1", "login2"]
+
+# GitHub logins to never report as maintainers (bots, former maintainers...).
+[maintainers_ignore]
+logins = []
