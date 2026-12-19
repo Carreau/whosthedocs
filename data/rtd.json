@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-19",
- "pending_requests": 474,
+ "pending_requests": 457,
  "projects": [
   {
    "slug": "binderhub",
@@ -30,59 +30,6 @@
     "yuvipanda"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/binderhub/"
-  },
-  {
-   "slug": "executablebookproject",
-   "name": "executablebooks",
-   "why": "repo:executablebooks/meta",
-   "repo": "https://github.com/executablebooks/meta.git",
-   "docs_url": "https://executablebooks.org/en/latest/",
-   "canonical_host": "executablebooks.org",
-   "custom_domains_seen": [
-    "ebp.jupyterbook.org",
-    "executablebooks.org"
-   ],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2020-02-24",
-   "modified": "2026-08-02",
-   "last_build": {
-    "date": "2026-08-02",
-    "success": false,
-    "count": 1537
-   },
-   "admins": [
-    "choldgraf",
-    "cjsewell",
-    "ebp-bot"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/executablebookproject/"
-  },
-  {
-   "slug": "executablebooks-team-compass",
-   "name": "ExecutableBooks Team Compass",
-   "why": "repo:executablebooks/team-compass",
-   "repo": "https://github.com/executablebooks/team-compass",
-   "docs_url": "https://compass.executablebooks.org/en/latest/",
-   "canonical_host": "compass.executablebooks.org",
-   "custom_domains_seen": [
-    "compass.executablebooks.org"
-   ],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2022-10-22",
-   "modified": "2022-10-22",
-   "last_build": {
-    "date": "2023-11-28",
-    "success": true,
-    "count": 12
-   },
-   "admins": [
-    "choldgraf"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/executablebooks-team-compass/"
   },
   {
    "slug": "executive-council-team-compass",
@@ -284,30 +231,6 @@
     "mmcky"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/jupyter-book/"
-  },
-  {
-   "slug": "jupyter-cache",
-   "name": "jupyter-cache",
-   "why": "repo:executablebooks/jupyter-cache",
-   "repo": "https://github.com/ExecutableBookProject/jupyter-cache.git",
-   "docs_url": "https://jupyter-cache.readthedocs.io/en/latest/",
-   "canonical_host": "jupyter-cache.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2020-03-13",
-   "modified": "2020-08-05",
-   "last_build": {
-    "date": "2026-12-10",
-    "success": true,
-    "count": 130
-   },
-   "admins": [
-    "cjsewell",
-    "ebp-bot"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/jupyter-cache/"
   },
   {
    "slug": "jupyter-client",
@@ -1358,30 +1281,6 @@
    "rtd_home": "https://app.readthedocs.org/projects/jupyterlite-sphinx/"
   },
   {
-   "slug": "jupytext",
-   "name": "Jupytext",
-   "why": "repo:mwouts/jupytext",
-   "repo": "https://github.com/mwouts/jupytext",
-   "docs_url": "https://jupytext.readthedocs.io/en/latest/",
-   "canonical_host": "jupytext.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2018-11-27",
-   "modified": "2021-11-08",
-   "last_build": {
-    "date": "2026-12-06",
-    "success": true,
-    "count": 623
-   },
-   "admins": [
-    "choldgraf",
-    "marc.wouts"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/jupytext/"
-  },
-  {
    "slug": "ltiauthenticator",
    "name": "ltiauthenticator",
    "why": "repo:jupyterhub/ltiauthenticator",
@@ -1439,55 +1338,6 @@
    "rtd_home": "https://app.readthedocs.org/projects/lumino/"
   },
   {
-   "slug": "markdown-it-py",
-   "name": "markdown-it-py",
-   "why": "repo:executablebooks/markdown-it-py",
-   "repo": "https://github.com/ExecutableBookProject/markdown-it-py.git",
-   "docs_url": "https://markdown-it-py.readthedocs.io/en/latest/",
-   "canonical_host": "markdown-it-py.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2020-05-07",
-   "modified": "2023-11-26",
-   "last_build": {
-    "date": "2026-12-18",
-    "success": true,
-    "count": 601
-   },
-   "admins": [
-    "choldgraf",
-    "cjsewell",
-    "ebp-bot"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/markdown-it-py/"
-  },
-  {
-   "slug": "mdit-py-plugins",
-   "name": "mdit-py-plugins",
-   "why": "repo:executablebooks/mdit-py-plugins",
-   "repo": "https://github.com/executablebooks/mdit-py-plugins.git",
-   "docs_url": "https://mdit-py-plugins.readthedocs.io/en/latest/",
-   "canonical_host": "mdit-py-plugins.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2021-05-03",
-   "modified": "2021-06-22",
-   "last_build": {
-    "date": "2026-12-18",
-    "success": true,
-    "count": 331
-   },
-   "admins": [
-    "cjsewell",
-    "ebp-bot"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/mdit-py-plugins/"
-  },
-  {
    "slug": "mybinder-sre",
    "name": "mybinder-SRE",
    "why": "repo:jupyterhub/mybinder.org-deploy",
@@ -1515,59 +1365,6 @@
     "yuvipanda"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/mybinder-sre/"
-  },
-  {
-   "slug": "myst-nb",
-   "name": "MyST-NB",
-   "why": "repo:executablebooks/myst-nb",
-   "repo": "https://github.com/ExecutableBookProject/MyST-NB.git",
-   "docs_url": "https://myst-nb.readthedocs.io/en/latest/",
-   "canonical_host": "myst-nb.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2020-02-23",
-   "modified": "2022-04-29",
-   "last_build": {
-    "date": "2026-12-13",
-    "success": false,
-    "count": 493
-   },
-   "admins": [
-    "bsipocz",
-    "choldgraf",
-    "cjsewell",
-    "ebp-bot"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/myst-nb/"
-  },
-  {
-   "slug": "myst-parser",
-   "name": "myst_parser",
-   "why": "repo:executablebooks/myst_parser",
-   "repo": "https://github.com/ExecutableBookProject/myst_parser.git",
-   "docs_url": "https://myst-parser.readthedocs.io/en/latest/",
-   "canonical_host": "myst-parser.readthedocs.io",
-   "custom_domains_seen": [
-    "myst.jupyterbook.org"
-   ],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2020-02-13",
-   "modified": "2023-03-07",
-   "last_build": {
-    "date": "2026-12-18",
-    "success": true,
-    "count": 768
-   },
-   "admins": [
-    "choldgraf",
-    "cjsewell",
-    "ebp-bot"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/myst-parser/"
   },
   {
    "slug": "native-authenticator",
@@ -1812,31 +1609,6 @@
    "rtd_home": "https://app.readthedocs.org/projects/oauthenticator/"
   },
   {
-   "slug": "papermill",
-   "name": "papermill",
-   "why": "repo:nteract/papermill",
-   "repo": "https://github.com/nteract/papermill",
-   "docs_url": "https://papermill.readthedocs.io/en/latest/",
-   "canonical_host": "papermill.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2018-01-15",
-   "modified": "2025-11-13",
-   "last_build": {
-    "date": "2026-12-08",
-    "success": true,
-    "count": 428
-   },
-   "admins": [
-    "MSeal",
-    "rgbkrk",
-    "willingc"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/papermill/"
-  },
-  {
    "slug": "pythreejs",
    "name": "pythreejs",
    "why": "repo:jupyter-widgets/pythreejs",
@@ -1918,299 +1690,6 @@
    "rtd_home": "https://app.readthedocs.org/projects/repo2docker/"
   },
   {
-   "slug": "scipy-ipython",
-   "name": "scipy-ipython",
-   "why": "repo:ipython/ipython",
-   "repo": "https://github.com/ipython/ipython",
-   "docs_url": "https://scipy-ipython.readthedocs.io/en/latest/",
-   "canonical_host": "scipy-ipython.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2015-01-21",
-   "modified": "2018-06-09",
-   "last_build": {
-    "date": "2018-12-10",
-    "success": true,
-    "count": 500
-   },
-   "admins": [
-    "kevinaloys"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/scipy-ipython/"
-  },
-  {
-   "slug": "sphinx-book-theme",
-   "name": "sphinx-book-theme",
-   "why": "repo:executablebooks/sphinx-book-theme",
-   "repo": "https://github.com/ExecutableBookProject/sphinx-book-theme.git",
-   "docs_url": "https://sphinx-book-theme.readthedocs.io/en/stable/",
-   "canonical_host": "sphinx-book-theme.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2020-03-31",
-   "modified": "2022-03-02",
-   "last_build": {
-    "date": "2026-12-08",
-    "success": true,
-    "count": 553
-   },
-   "admins": [
-    "bsipocz",
-    "choldgraf",
-    "cjsewell",
-    "ebp-bot"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/sphinx-book-theme/"
-  },
-  {
-   "slug": "sphinx-comments",
-   "name": "Sphinx Comments",
-   "why": "repo:executablebooks/sphinx-comments",
-   "repo": "https://github.com/executablebooks/sphinx-comments",
-   "docs_url": "https://sphinx-comments.readthedocs.io/en/latest/",
-   "canonical_host": "sphinx-comments.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2020-08-10",
-   "modified": "2020-08-10",
-   "last_build": {
-    "date": "2023-05-03",
-    "success": true,
-    "count": 21
-   },
-   "admins": [
-    "choldgraf"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/sphinx-comments/"
-  },
-  {
-   "slug": "sphinx-copybutton",
-   "name": "sphinx-copybutton",
-   "why": "repo:executablebooks/sphinx-copybutton",
-   "repo": "https://github.com/ExecutableBookProject/sphinx-copybutton.git",
-   "docs_url": "https://sphinx-copybutton.readthedocs.io/en/latest/",
-   "canonical_host": "sphinx-copybutton.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2018-10-18",
-   "modified": "2021-06-22",
-   "last_build": {
-    "date": "2026-12-07",
-    "success": true,
-    "count": 229
-   },
-   "admins": [
-    "choldgraf",
-    "cjsewell",
-    "ebp-bot"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/sphinx-copybutton/"
-  },
-  {
-   "slug": "sphinx-design",
-   "name": "sphinx-design",
-   "why": "repo:executablebooks/sphinx-design",
-   "repo": "https://github.com/executablebooks/sphinx-design.git",
-   "docs_url": "https://sphinx-design.readthedocs.io/en/latest/",
-   "canonical_host": "sphinx-design.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2021-07-22",
-   "modified": "2021-08-17",
-   "last_build": {
-    "date": "2026-12-15",
-    "success": true,
-    "count": 519
-   },
-   "admins": [
-    "choldgraf",
-    "cjsewell"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/sphinx-design/"
-  },
-  {
-   "slug": "sphinx-external-toc",
-   "name": "sphinx-external-toc",
-   "why": "repo:executablebooks/sphinx-external-toc",
-   "repo": "https://github.com/executablebooks/sphinx-external-toc.git",
-   "docs_url": "https://sphinx-external-toc.readthedocs.io/en/latest/",
-   "canonical_host": "sphinx-external-toc.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2021-04-02",
-   "modified": "2021-06-22",
-   "last_build": {
-    "date": "2026-12-14",
-    "success": true,
-    "count": 360
-   },
-   "admins": [
-    "cjsewell",
-    "ebp-bot"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/sphinx-external-toc/"
-  },
-  {
-   "slug": "sphinx-jupyterbook-latex",
-   "name": "sphinx-jupyterbook-latex",
-   "why": "repo:executablebooks/sphinx-jupyterbook-latex",
-   "repo": "https://github.com/executablebooks/sphinx-jupyterbook-latex.git",
-   "docs_url": "https://sphinx-jupyterbook-latex.readthedocs.io/en/latest/",
-   "canonical_host": "sphinx-jupyterbook-latex.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2021-10-12",
-   "modified": "2021-10-21",
-   "last_build": {
-    "date": "2023-12-11",
-    "success": true,
-    "count": 45
-   },
-   "admins": [
-    "mmcky"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/sphinx-jupyterbook-latex/"
-  },
-  {
-   "slug": "sphinx-panels",
-   "name": "sphinx-panels",
-   "why": "repo:executablebooks/sphinx-panels",
-   "repo": "https://github.com/executablebooks/sphinx-panels.git",
-   "docs_url": "https://sphinx-panels.readthedocs.io/en/latest/",
-   "canonical_host": "sphinx-panels.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2020-05-01",
-   "modified": "2021-06-22",
-   "last_build": {
-    "date": "2026-06-12",
-    "success": false,
-    "count": 104
-   },
-   "admins": [
-    "cjsewell",
-    "ebp-bot"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/sphinx-panels/"
-  },
-  {
-   "slug": "sphinx-proof",
-   "name": "sphinx-proof",
-   "why": "repo:executablebooks/sphinx-proof",
-   "repo": "https://github.com/executablebooks/sphinx-proof",
-   "docs_url": "https://sphinx-proof.readthedocs.io/en/latest/",
-   "canonical_host": "sphinx-proof.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2020-10-09",
-   "modified": "2020-10-09",
-   "last_build": {
-    "date": "2026-11-11",
-    "success": true,
-    "count": 90
-   },
-   "admins": [
-    "choldgraf",
-    "cjsewell",
-    "ebp-bot",
-    "mmcky",
-    "najuzilu"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/sphinx-proof/"
-  },
-  {
-   "slug": "sphinx-tabs",
-   "name": "sphinx-tabs",
-   "why": "repo:executablebooks/sphinx-tabs",
-   "repo": "https://github.com/executablebooks/sphinx-tabs.git",
-   "docs_url": "https://sphinx-tabs.readthedocs.io/en/latest/",
-   "canonical_host": "sphinx-tabs.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2020-08-17",
-   "modified": "2021-06-22",
-   "last_build": {
-    "date": "2026-12-14",
-    "success": true,
-    "count": 222
-   },
-   "admins": [
-    "cjsewell",
-    "ebp-bot"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/sphinx-tabs/"
-  },
-  {
-   "slug": "sphinx-thebe",
-   "name": "sphinx-thebe",
-   "why": "repo:executablebooks/sphinx-thebe",
-   "repo": "https://github.com/executablebooks/sphinx-thebe",
-   "docs_url": "https://sphinx-thebe.readthedocs.io/en/latest/",
-   "canonical_host": "sphinx-thebe.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2020-07-16",
-   "modified": "2023-01-26",
-   "last_build": {
-    "date": "2026-09-02",
-    "success": false,
-    "count": 54
-   },
-   "admins": [
-    "choldgraf",
-    "cjsewell",
-    "rowanc1"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/sphinx-thebe/"
-  },
-  {
-   "slug": "sphinx-togglebutton",
-   "name": "sphinx-togglebutton",
-   "why": "repo:executablebooks/sphinx-togglebutton",
-   "repo": "https://github.com/executablebookproject/sphinx-togglebutton",
-   "docs_url": "https://sphinx-togglebutton.readthedocs.io/en/latest/",
-   "canonical_host": "sphinx-togglebutton.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2020-01-08",
-   "modified": "2021-06-22",
-   "last_build": {
-    "date": "2026-09-02",
-    "success": true,
-    "count": 98
-   },
-   "admins": [
-    "choldgraf",
-    "cjsewell",
-    "ebp-bot"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/sphinx-togglebutton/"
-  },
-  {
    "slug": "the-littlest-jupyterhub",
    "name": "the-littlest-jupyterhub",
    "why": "repo:jupyterhub/the-littlest-jupyterhub",
@@ -2241,33 +1720,6 @@
     "yuvipanda"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/the-littlest-jupyterhub/"
-  },
-  {
-   "slug": "thebe",
-   "name": "Thebe",
-   "why": "repo:executablebooks/thebe",
-   "repo": "https://github.com/executablebooks/thebe",
-   "docs_url": "https://thebe.readthedocs.io/en/stable/",
-   "canonical_host": "thebe.readthedocs.io",
-   "custom_domains_seen": [],
-   "translation_of": null,
-   "subproject_of": null,
-   "language": "en",
-   "created": "2020-08-13",
-   "modified": "2023-02-02",
-   "last_build": {
-    "date": "2026-06-23",
-    "success": false,
-    "count": 547
-   },
-   "admins": [
-    "choldgraf",
-    "cjsewell",
-    "minrk",
-    "rowanc1",
-    "stevejpurves"
-   ],
-   "rtd_home": "https://app.readthedocs.org/projects/thebe/"
   },
   {
    "slug": "traitlets",
@@ -2529,17 +1981,6 @@
  ],
  "domains": [
   {
-   "host": "compass.executablebooks.org",
-   "cname": [
-    "readthedocs.io"
-   ],
-   "status": 302,
-   "project": "executablebooks-team-compass",
-   "is_rtd": true,
-   "method": "custom_domain",
-   "location": "https://compass.executablebooks.org/en/latest/"
-  },
-  {
    "host": "compass.hub.jupyter.org",
    "cname": [
     "readthedocs.io"
@@ -2582,17 +2023,6 @@
    "is_rtd": true,
    "method": "custom_domain",
    "location": null
-  },
-  {
-   "host": "executablebooks.org",
-   "cname": [
-    "readthedocs.io"
-   ],
-   "status": 302,
-   "project": "executablebookproject",
-   "is_rtd": true,
-   "method": "custom_domain",
-   "location": "https://executablebooks.org/en/latest/"
   },
   {
    "host": "myst.jupyterbook.org",
@@ -2659,6 +2089,7 @@
   "dtale": "pre-filter: docs link man-group/dtale",
   "elyra": "pre-filter: docs link readthedocs/sphinx_rtd_theme",
   "euporie": "pre-filter: docs link joouha/euporie, readthedocs/sphinx_rtd_theme",
+  "executablebookproject": "pre-filter: docs link executablebooks/meta",
   "floweaver": "pre-filter: docs link bitprophet/alabaster",
   "geodynamics-with-underworld": "pre-filter: docs link docker/kitematic, snide/sphinx_rtd_theme, underworldcode/underworld2",
   "geospatial": "pre-filter: docs link giswqs/geospatial, rtfd/sphinx_rtd_theme",
@@ -2702,6 +2133,7 @@
   "mosaik-docker-jl": "pre-filter: docs link readthedocs/sphinx_rtd_theme",
   "msticnb": "pre-filter: docs link readthedocs/sphinx_rtd_theme",
   "mujpy": "pre-filter: docs link readthedocs/sphinx_rtd_theme",
+  "myst-parser": "pre-filter: docs link executablebooks/myst-parser",
   "nbcollate": "pre-filter: docs link olin-computing/assignment-dashboard, olin-computing/classroom-tools, osteele/assignment-tools",
   "nbfigtulz": "pre-filter: docs link avitase/nbfigtulz, readthedocs/sphinx_rtd_theme",
   "nbmeta": "pre-filter: docs link apache/arrow, audreyr/cookiecutter, audreyr/cookiecutter-pypackage",
@@ -2717,7 +2149,7 @@
   "ozcore": "pre-filter: docs link ozgurkalan/ozcore, psf/black, readthedocs/sphinx_rtd_theme",
   "pallas": "pre-filter: docs link akamai/pallas, bitprophet/alabaster",
   "pandas-visual-analysis": "pre-filter: docs link bitprophet/alabaster, meffmadd/pandas-visual-analysis",
-  "papermill-docs": "pre-filter: no docs published",
+  "papermill": "pre-filter: docs link ambv/black, nteract/papermill, pradyunsg/furo",
   "papermill-origami": "pre-filter: docs link noteable-io/papermill-origami",
   "perfume": "pre-filter: docs link leifwalsh/perfume, rtfd/sphinx_rtd_theme",
   "phosphorjs": "pre-filter: docs link snide/sphinx_rtd_theme",
@@ -2741,7 +2173,6 @@
   "sfac-py": "pre-filter: docs link bitprophet/alabaster",
   "simple-azure": "pre-filter: docs link azure/azure-quickstart-templates, lee212/simpleazure, snide/sphinx_rtd_theme",
   "softpython": "pre-filter: docs link davidleoni/jupman, davidleoni/softpython-it, readthedocs/sphinx_rtd_theme",
-  "sphinx-exercise": "pre-filter: docs link lizardzhou/sphinx-exercise, rtfd/sphinx_rtd_theme",
   "sphinx-k3d-screenshot": "pre-filter: docs link k3d-tools/k3d-jupyter, readthedocs/sphinx_rtd_theme",
   "sphinx-nbexamples": "pre-filter: docs link chilipp/sphinx-nbexamples, rtfd/sphinx_rtd_theme",
   "sqltrack": "pre-filter: docs link idsia/sacred, pradyunsg/furo",
@@ -2773,6 +2204,7 @@
   "ipython2cwl": "https://github.com/common-workflow-lab/ipython2cwl.git",
   "ipywidgets-server": "https://github.com/pbugnion/ipywidgets_server",
   "jupyter-app-launcher": "https://github.com/trungleduc/jupyter_app_launcher.git",
+  "jupyter-cache": "https://github.com/ExecutableBookProject/jupyter-cache.git",
   "jupyter-contrib-nbextensions": "https://github.com/ipython-contrib/jupyter_contrib_nbextensions",
   "jupyter-docs-cn": "https://github.com/denlly/jupyter-doc.git",
   "jupyter-format": "https://github.com/mgeier/jupyter-format.git",
@@ -2802,6 +2234,7 @@
   "jupyterlab-omnisci": "https://github.com/Quansight/jupyterlab-omnisci.git",
   "jupyterlab-slurm": "https://github.com/NERSC/jupyterlab-slurm.git",
   "jupyterstarters": "https://github.com/deathbeds/jupyterlab-starters",
+  "jupytext": "https://github.com/mwouts/jupytext",
   "k3d-jupyter": "https://github.com/K3D-tools/K3D-jupyter",
   "mapboxgl-jupyter": "https://github.com/mapbox/mapboxgl-jupyter",
   "metacall-jupyter-kernel": "https://github.com/metacall/jupyter-kernel",
@@ -2825,7 +2258,6 @@
   "2i2c-pilot-documentation": "pre-filter: docs link 2i2c-org/docs",
   "2i2c-pilot-hubs": "pre-filter: docs link 2i2c-org/infrastructure",
   "2i2c-team-compass": "pre-filter: docs link 2i2c-org/infrastructure, 2i2c-org/team-compass",
-  "adaptive": "pre-filter: docs link python-adaptive/adaptive",
   "aiida-archive-demo": "pre-filter: docs link aiidateam/aiida-core, chrisjsewell/aiida-archive-demo",
   "aiida-blog": "pre-filter: docs link aiidateam/aiida-blog",
   "aiida-core": "pre-filter: docs link aiidateam/aiida-core",
@@ -2842,29 +2274,20 @@
   "altair": "pre-filter: docs link carreau/altair, snide/sphinx_rtd_theme",
   "ambigauss": "pre-filter: docs link bitprophet/alabaster",
   "astcheck": "pre-filter: docs link rtfd/sphinx_rtd_theme, takluyver/astcheck",
-  "astropy4cambridge": "pre-filter: docs link astrofrog/astropy4cambridge, snide/sphinx_rtd_theme",
-  "astroquery": "pre-filter: docs link astropy/astroquery, astropy/pytest-astropy, keflavich/vamdclib-1",
   "astsearch": "pre-filter: docs link hchasestevens/astpath, rtfd/sphinx_rtd_theme, takluyver/astsearch",
   "asyncio-notes": "pre-filter: docs link bitprophet/alabaster",
-  "audition": "pre-filter: docs link rowanc1/audition, snide/sphinx_rtd_theme",
   "backcall": "pre-filter: docs link rtfd/sphinx_rtd_theme, takluyver/backcall",
   "bipype": "pre-filter: docs link krassowski/bipype, snide/sphinx_rtd_theme",
   "black": "pre-filter: docs link pradyunsg/furo, psf/black",
   "bookstore": "pre-filter: docs link bitprophet/alabaster, nteract/bookstore",
   "canvascli": "pre-filter: docs link bitprophet/alabaster",
   "carol-nbdime": "pre-filter: docs link snide/sphinx_rtd_theme, willingc/nbdime",
-  "cbcpost": "pre-filter: docs link snide/sphinx_rtd_theme",
   "cnw-contextlib2": "pre-filter: docs link ncoghlan/contextlib2, snide/sphinx_rtd_theme, willingc/contextlib2",
   "cocat": "pre-filter: docs link sciqlop/cocat, sciqlop/tscat",
   "contactpp": "pre-filter: docs link pbugnion/contactpp, snide/sphinx_rtd_theme",
   "cpython-devguide": "pre-filter: docs link pradyunsg/furo, python/cpython, python/devguide",
   "damnit": "pre-filter: docs link european-xfel/damnit",
-  "dask-local": "pre-filter: docs link jcrist/dask, snide/sphinx_rtd_theme",
-  "dask-searchcv": "pre-filter: docs link dask/dask-ml, dask/dask-searchcv, rtfd/sphinx_rtd_theme",
-  "dask-yarn": "pre-filter: docs link dask/dask-tutorial, dask/dask-yarn, readthedocs/sphinx_rtd_theme",
   "datalayer": "pre-filter: no docs published",
-  "datashader": "pre-filter: docs link bokeh/datashader, snide/sphinx_rtd_theme",
-  "datashader-local": "pre-filter: docs link bokeh/datashader, jcrist/datashader, snide/sphinx_rtd_theme",
   "declarative-parser": "pre-filter: docs link kn-bibs/pathways-analysis, krassowski/declarative-parser, rtfd/sphinx_rtd_theme",
   "dim-boilerplate": "pre-filter: docs link parente/dim-boilerplate, parente/dim-game, snide/sphinx_rtd_theme",
   "disk-objectstore": "pre-filter: docs link aiidateam/disk-objectstore",
@@ -2875,11 +2298,14 @@
   "docs-community": "pre-filter: docs link pradyunsg/furo, python/docs-community, python/editorial-board",
   "doitoml": "pre-filter: docs link casey/just, conda-forge/doitoml-split-feedstock, deathbeds/doitoml",
   "easy-entrez": "pre-filter: docs link dhimmel/pubmedpy, jordibc/entrez, krassowski/easy-entrez",
+  "ebp-sphinx-examples": "pre-filter: docs link executablebooks/sphinx-examples",
+  "ebp-sphinx-exercise": "pre-filter: docs link executablebooks/sphinx-exercise",
   "egg-smol-python": "pre-filter: docs link adobe/react-spectrum, egraphs-good/egglog, egraphs-good/egglog-python",
   "egglog-python": "pre-filter: docs link adobe/react-spectrum, egraphs-good/egglog, egraphs-good/egglog-python",
   "entrypoints": "pre-filter: docs link rtfd/sphinx_rtd_theme, takluyver/entrypoints",
   "epistasis": "pre-filter: docs link bitprophet/alabaster",
   "everware": "pre-filter: no docs published",
+  "executablebooks-team-compass": "pre-filter: docs link executablebooks/meta, executablebooks/team-compass",
   "extra-data": "pre-filter: no docs published",
   "extra-geom": "pre-filter: no docs published",
   "extra-proposal": "pre-filter: no docs published",
@@ -2894,27 +2320,26 @@
   "gabalafoulumino": "pre-filter: no docs published",
   "gabalafoumy-pst": "pre-filter: no docs published",
   "gabalafoupydata-sphinx-theme": "pre-filter: no docs published",
-  "gcsfs": "pre-filter: docs link fsspec/gcsfs, readthedocs/sphinx_rtd_theme",
-  "geeplot": "pre-filter: docs link 12rambau/pypackage, gee-community/geeplot",
-  "geeservermap": "pre-filter: docs link 12rambau/pypackage, louis-dreyfus-comany/geeservermap",
-  "geetools": "pre-filter: docs link gee-community/geetools",
   "genai": "pre-filter: no docs published",
   "geo-dockerspawner": "pre-filter: no docs published",
-  "geogrid": "pre-filter: docs link 12rambau/geogrid, readthedocs/sphinx_rtd_theme",
-  "gpgraph": "pre-filter: docs link bitprophet/alabaster",
-  "gpmap": "pre-filter: docs link bitprophet/alabaster",
-  "gpvolve": "pre-filter: docs link bitprophet/alabaster, markovmodel/msmtools, markovmodel/pyemma",
-  "grave": "pre-filter: docs link bitprophet/alabaster",
-  "greentreesnakes": "pre-filter: docs link gyermolenko/awesome-python-ast, hchasestevens/show_ast, readthedocs/sphinx_rtd_theme",
-  "h5py": "pre-filter: docs link h5py/h5py, readthedocs/sphinx_rtd_theme",
-  "helloworld-transifex-rtd": "pre-filter: docs link bitprophet/alabaster",
-  "helloworld-transifex-rtd-es": "pre-filter: docs link bitprophet/alabaster",
-  "hubploy": "pre-filter: docs link bitprophet/alabaster, pangeo-data/terraform-deploy, yuvipanda/hubploy",
-  "image-registration": "pre-filter: docs link keflavich/image_registration",
-  "ipydatetime": "pre-filter: docs link readthedocs/sphinx_rtd_theme, rtfd/sphinx_rtd_theme, vidartf/ipydatetime"
+  "markdown-it-py": "pre-filter: docs link executablebooks/markdown-it-py, jgm/commonmark, markdown-it/markdown-it",
+  "mdit-py-plugins": "pre-filter: docs link articles/basic-writing-and-formatting-syntax, articles/organizing-information-with-tables, asabaylus/3071099",
+  "myst-nb": "pre-filter: docs link executablebooks/jupyterlab-myst, executablebooks/myst-nb",
+  "sphinx-book-theme": "pre-filter: docs link executablebooks/sphinx-book-theme",
+  "sphinx-comments": "pre-filter: docs link executablebooks/sphinx-comments",
+  "sphinx-copybutton": "pre-filter: docs link executablebookproject/sphinx-copybutton, executablebooks/sphinx-copybutton",
+  "sphinx-panels": "pre-filter: docs link executablebooks/sphinx-design, executablebooks/sphinx-panels, executablebooks/sphinx-tabs",
+  "sphinx-proof": "pre-filter: docs link executablebooks/sphinx-proof",
+  "sphinx-thebe": "pre-filter: docs link executablebooks/sphinx-thebe",
+  "sphinx-togglebutton": "pre-filter: docs link executablebooks/sphinx-togglebutton",
+  "sphinx-design": "https://github.com/executablebooks/sphinx-design.git",
+  "sphinx-external-toc": "https://github.com/executablebooks/sphinx-external-toc.git",
+  "sphinx-tabs": "https://github.com/executablebooks/sphinx-tabs.git",
+  "thebe": "https://github.com/executablebooks/thebe"
  },
  "pending_slugs": [
   "12rambau-pypackage",
+  "adaptive",
   "aep",
   "aiida",
   "aiida-qe-demo",
@@ -2922,24 +2347,35 @@
   "awkward-array",
   "boa-build",
   "cbcflow",
+  "cbcpost",
   "chartpress",
   "cpython-previews",
-  "dask",
   "drivers-atlas-testing",
-  "ebp-sphinx-examples",
-  "ebp-sphinx-exercise",
   "enterprise-gateway",
   "eslint-plugin",
   "euroscipy-2022-jupyterlite-emscripten-forge",
-  "extension-helpers",
+  "geeplot",
+  "geeservermap",
+  "geetools",
   "geo-mybinder-deploy",
+  "geogrid",
   "georgiana-jh-docs",
   "git2cpp",
   "github-activity",
   "glue-jupyter",
   "glue-jupyterlab",
+  "gpgraph",
+  "gpmap",
   "gpseer",
+  "gpvolve",
+  "grave",
+  "greentreesnakes",
+  "h5py",
   "hatch-jupyter-builder",
+  "helloworld-transifex-rtd",
+  "helloworld-transifex-rtd-es",
+  "hubploy",
+  "ipydatetime",
   "ipydrawio",
   "ipygany",
   "ipygee",
@@ -2957,7 +2393,6 @@
   "jons-widgets-fork",
   "jsonextended",
   "jupikchr",
-  "jupinx",
   "jupyak",
   "jupyter-accessibility",
   "jupyter-ai-lite",
@@ -3024,7 +2459,6 @@
   "learning-with-jupyterhub",
   "lens",
   "litegitpuller",
-  "lxml",
   "magnics",
   "mamba",
   "mamba-fork",
@@ -3032,8 +2466,6 @@
   "marcwouts-demo",
   "markdown-it-mermaid",
   "markup-test-cases",
-  "matplotlib",
-  "matrixutils",
   "metadsl",
   "microbit-micropython",
   "minimalist-cpython",
@@ -3069,16 +2501,13 @@
   "nbsphinx-link",
   "nbsphinx-pydata-theme-gabalafou",
   "nmag",
-  "nord",
   "notify2",
   "nteract-scrapbook",
-  "numpydoc",
   "oautjh",
   "oct2py",
   "octave-kernel",
   "okgrade",
   "olras",
-  "omf",
   "opensartoolkit",
   "opentree",
   "osfclient",
@@ -3093,20 +2522,15 @@
   "phylopandas",
   "physcraper",
   "pipcreate",
-  "platter",
   "plotchecker",
   "plumpy",
-  "pocco-click",
   "practical-sphinx",
-  "processing",
-  "propertiespy",
   "pst-notebook-cell-styling",
   "ptyprocess",
   "pushgppy",
   "pybamm",
   "pybv",
   "pyconde2023-jupyterlite",
-  "pydata-pandas",
   "pydata-sphinx-theme",
   "pydownload",
   "pygadm",
@@ -3114,7 +2538,6 @@
   "pygauss",
   "pyladies",
   "pymablock",
-  "pymatsolver",
   "pymongo",
   "pymongo-voyageai",
   "pymongo-voyageai-multimodal",
@@ -3133,8 +2556,6 @@
   "python-modernize",
   "python-package-template",
   "pyttsx",
-  "pyvo",
-  "pyvuetify",
   "pyxdg",
   "pyzenhub",
   "pyzmq",
@@ -3142,7 +2563,6 @@
   "qsymm",
   "qtawesome",
   "qtawesomedocs",
-  "quanteconpy",
   "quantum-mobile",
   "quetz",
   "react-ipywidgets",
@@ -3150,41 +2570,28 @@
   "reversion",
   "rfigure",
   "riemapp",
-  "rio-vrt",
-  "ripper",
   "robotic-sailing-intro",
   "robotkernel",
   "rrosio-nbclassic",
   "rse-tre-community",
   "rst-to-myst",
   "rtd-test-x",
-  "rvlib",
   "satre-archimate",
   "satre-specification",
   "satre-specification-es",
   "satre-website",
   "scikit-monaco",
   "scipy-2022-jupyterlite-virtual-poster",
-  "scipy-numpy",
   "security-inventory",
-  "sepal-doc",
-  "sepal-doc-es",
-  "sepal-doc-fr",
-  "sepal-ui",
   "seqspace",
   "server-side-documents",
-  "simpeg",
-  "simpegmt",
-  "simpegpf",
   "software-documentation",
   "specifications",
   "sphinx-2i2c-theme",
   "sphinx-autodoc2",
-  "sphinx-btn",
   "sphinx-builder-classes",
   "sphinx-codelinks",
   "sphinx-conditional-asset",
-  "sphinx-icon",
   "sphinx-jinja2",
   "sphinx-mounts",
   "sphinx-needs",
@@ -3193,7 +2600,6 @@
   "sphinx-pydantic",
   "sphinx-pyscript",
   "sphinx-rust",
-  "sphinx-social",
   "sphinx-social-previews",
   "sphinx-sqlalchemy",
   "sphinx-subfigure",
@@ -3201,17 +2607,10 @@
   "sphinx-test-reports",
   "sphinx-timeline",
   "sphinx-tippy",
-  "sphinx-tomyst",
   "sphinx-ub-directives",
-  "sphinxcontrib-jupyter",
-  "sphinxcontrib-skeleton",
-  "sphinxcontrib-termynal",
-  "sphinxcontrib-video",
   "sqla-tutorials-nb",
   "sqlite3-hat",
-  "steno3dmat",
   "team-compass",
-  "temp-test-rtfd",
   "terminado",
   "test-aiobotocore",
   "test-binderhub",
@@ -3271,7 +2670,6 @@
   "uproot",
   "urljsf",
   "vaex",
-  "vectormath",
   "vms",
   "voici",
   "weatbag",

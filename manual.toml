@@ -2,7 +2,9 @@
 # what the script discovers automatically.
 
 [settings]
-# GitHub orgs to crawl completely.
+# GitHub orgs to crawl completely: Jupyter subproject orgs only (see
+# https://jupyter.org/governance/list-of-subprojects/). ExecutableBooks (MyST, sphinx-* extensions)
+# is a separate project, not the jupyter-book org.
 orgs = [
   "jupyter",
   "jupyterlab",
@@ -17,7 +19,6 @@ orgs = [
   "jupyter-incubator",
   "jupyter-governance",
   "jupyter-book",
-  "executablebooks",
   "binder-examples",
   "jupytercon",
 ]
@@ -28,10 +29,8 @@ min_contributions = 20
 max_inferred = 5
 
 # Repos that live outside the orgs above but belong in the list.
-extra_repos = [
-  "mwouts/jupytext",
-  "nteract/papermill",
-]
+# (mwouts/jupytext and nteract/papermill used to be here: not Jupyter subprojects.)
+extra_repos = []
 
 # Repos to drop from the list entirely.
 exclude_repos = []
@@ -58,7 +57,6 @@ apex_domains = [
   "jupyter.org",
   "ipython.org",
   "jupyterbook.org",
-  "executablebooks.org",
   "mybinder.org",
   "jupyterlite.org",
   "voila.dev",
@@ -101,24 +99,6 @@ seed_slugs = [
   "xeus-zmq",
   "xeus-cpp",
   "jupyter-lsp",
-  "myst-nb",
-  "sphinx-book-theme",
-  "sphinx-design",
-  "sphinx-copybutton",
-  "sphinx-togglebutton",
-  "sphinx-thebe",
-  "thebe",
-  "jupyter-cache",
-  "sphinx-tabs",
-  "mdit-py-plugins",
-  "markdown-it-py",
-  "sphinx-comments",
-  "sphinx-panels",
-  "sphinx-external-toc",
-  "sphinx-exercise",
-  "sphinx-proof",
-  "sphinx-jupyterbook-latex",
-  "myst-parser",
   "nbgitpuller",
   "jupyter-releaser",
   "jupyter-scheduler",
@@ -154,16 +134,14 @@ seed_slugs = [
   "jupyterlab-blockly",
   "jupyterlab-variableinspector",
   "jupyterlab-execute-time",
-  "jupytext",
-  "papermill-docs",
 ]
 # Same as [rtd_overrides] values: always treat these slugs as in scope.
 extra_slugs = []
 # RTD tags whose projects are candidates (kept only if they match the scope rules).
 tags = ["jupyter", "jupyterlab", "ipython"]
 # Slugs never to report.
-ignore_slugs = []
+# scipy-ipython: third-party project pointing at ipython/ipython, not run by IPython.
+ignore_slugs = ["scipy-ipython"]
 
 # Renamed GitHub orgs (old name as still recorded on RTD -> current name).
 [rtd.org_aliases]
-"executablebookproject" = "executablebooks"
