@@ -22,8 +22,8 @@ Outputs: data/rtd.json, RTD.md
 
 Read the Docs rate-limits anonymous clients hard (~20 req/min). The first full run takes a
 while; responses are cached (--ttl-days, default 7) in .cache/rtd, so interrupted runs resume
-where they stopped. In CI, .github/workflows/rtd-inventory.yml runs hourly with --budget 180
-(~12 min at the default 15 req/min); after 3 HTTP 429s a budgeted run stops making new requests.
+where they stopped. In CI, .github/workflows/rtd-inventory.yml runs hourly with --budget 50
+--interval 6 (~5 min at 10 req/min); after 3 HTTP 429s a budgeted run stops making new requests.
 """
 from __future__ import annotations
 

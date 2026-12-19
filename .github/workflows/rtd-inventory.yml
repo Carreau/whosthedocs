@@ -1,5 +1,5 @@
-# Hourly crawl of Read the Docs. Each run makes at most `budget` uncached RTD requests, one every
-# 4s (RTD allows ~20/min for anonymous clients; the script slows down and stops early on 429).
+# Hourly ~5 minute crawl of Read the Docs: at most `budget` (50) uncached RTD requests, one every
+# 6s = 10/min (RTD allows ~20/min for anonymous clients; the script slows down and stops early on 429).
 # Responses are kept in the Actions cache, and RTD.md / data/rtd.json are committed when the
 # inventory actually changed, so progress accumulates run after run.
 name: RTD inventory
@@ -11,7 +11,7 @@ on:
     inputs:
       budget:
         description: "Max uncached Read the Docs requests for this run"
-        default: "180"
+        default: "50"
 
 permissions:
   contents: write
@@ -23,7 +23,7 @@ concurrency:
 jobs:
   crawl:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -45,8 +45,8 @@ jobs:
 
       - name: Crawl
         env:
-          BUDGET: ${{ inputs.budget || '180' }}
-        run: python rtd_inventory.py --budget "$BUDGET" --ttl-days 60
+          BUDGET: ${{ inputs.budget || '50' }}
+        run: python rtd_inventory.py --budget "$BUDGET" --interval 6 --ttl-days 60
 
       - name: Save HTTP cache
         if: always()
