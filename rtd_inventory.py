@@ -22,7 +22,8 @@ Outputs: data/rtd.json, RTD.md
 
 Read the Docs rate-limits anonymous clients hard (~20 req/min). The first full run takes a
 while; responses are cached (--ttl-days, default 7) in .cache/rtd, so interrupted runs resume
-where they stopped. In CI, .github/workflows/rtd-inventory.yml runs hourly with --budget 5.
+where they stopped. In CI, .github/workflows/rtd-inventory.yml runs hourly with --budget 180
+(~12 min at the default 15 req/min); after 3 HTTP 429s a budgeted run stops making new requests.
 """
 from __future__ import annotations
 
@@ -56,7 +57,10 @@ args: argparse.Namespace
 CACHE: Path
 _throttle_lock = threading.Lock()
 _last_api_call = [0.0]
-API_MIN_INTERVAL = 3.0  # seconds between any two readthedocs.org calls (anonymous access is rate limited)
+# Seconds between two Read the Docs requests (overridden by --interval). RTD tolerates roughly
+# 20 req/min from anonymous clients; we default to 15/min and slow down further on any 429.
+API_MIN_INTERVAL = 4.0
+TOO_MANY: list[str] = []  # 429 responses seen this run
 FAILED: list[str] = []
 DEFERRED: list[str] = []  # uncached RTD URLs skipped because the --budget was spent
 _budget_lock = threading.Lock()
@@ -69,7 +73,7 @@ def rtd_host(url: str) -> bool:
 def throttle(url: str):
     if not rtd_host(url): return
     with _throttle_lock:
-        wait = _last_api_call[0] + API_MIN_INTERVAL - time.time()
+        wait = _last_api_call[0] + args.interval - time.time()
         if wait > 0: time.sleep(wait)
         _last_api_call[0] = time.time()
 
@@ -107,6 +111,13 @@ def fetch(url: str, method: str = "GET", ttl: float | None = None):
             if status == 429:
                 delay = int(headers.get("Retry-After") or 0) or 20 * (attempt + 1)
                 print(f"  429 on {url}, sleeping {delay}s", file=sys.stderr)
+                if rtd_host(url):
+                    with _budget_lock:
+                        TOO_MANY.append(url)
+                        args.interval = min(args.interval * 1.5, 30)  # be nicer for the rest of the run
+                        if len(TOO_MANY) >= 3 and args.budget is not None and args.budget > 0:
+                            print("  repeated 429s: no new requests this run", file=sys.stderr)
+                            args.budget = 0
                 if rtd_host(url):
                     with _throttle_lock:  # block every API caller, not just this thread
                         time.sleep(delay)
@@ -247,6 +258,8 @@ def main():
     ap.add_argument("--budget", type=int, default=None,
                     help="max uncached Read the Docs requests this run (for small hourly CI runs); "
                          "the rest is deferred to the next run thanks to the cache")
+    ap.add_argument("--interval", type=float, default=API_MIN_INTERVAL,
+                    help="seconds between two Read the Docs requests (grows automatically on 429)")
     ap.add_argument("--ttl-days", type=float, default=7, help="how long cached responses stay fresh")
     ap.add_argument("--rounds", type=int, default=3,
                     help="spider depth: admins of in-scope projects -> their other projects -> ...")
