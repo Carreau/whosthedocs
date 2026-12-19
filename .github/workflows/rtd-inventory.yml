@@ -1,0 +1,72 @@
+# Hourly ~5 minute crawl of Read the Docs: at most `budget` (50) uncached RTD requests, one every
+# 6s = 10/min (RTD allows ~20/min for anonymous clients; the script slows down and stops early on 429).
+# Responses are kept in the Actions cache, and RTD.md / data/rtd.json are committed when the
+# inventory actually changed, so progress accumulates run after run.
+name: RTD inventory
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+    inputs:
+      budget:
+        description: "Max uncached Read the Docs requests for this run"
+        default: "50"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: rtd-inventory
+  cancel-in-progress: false
+
+jobs:
+  crawl:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore HTTP cache
+        id: cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/rtd
+          key: rtd-cache-${{ github.run_id }}
+          restore-keys: rtd-cache-
+
+      - name: Bootstrap from the committed seed cache (first run / cache evicted)
+        if: steps.cache.outputs.cache-matched-key == ''
+        run: test -f seed/rtd-cache.tar.xz && tar -xJf seed/rtd-cache.tar.xz || true
+
+      - name: Crawl
+        env:
+          BUDGET: ${{ inputs.budget || '50' }}
+        run: python rtd_inventory.py --budget "$BUDGET" --interval 6 --ttl-days 60
+
+      - name: Save HTTP cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/rtd
+          key: rtd-cache-${{ github.run_id }}
+
+      - name: Commit results if they changed
+        run: |
+          git add RTD.md data/rtd.json
+          # ignore the "generated on" date so unchanged inventories do not produce commits
+          if git diff --cached --quiet -I'Generated' -I'"generated"'; then
+            echo "no change"; exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898+github-actions[bot]@users.noreply.github.com"
+          git commit -m "RTD inventory update ($(date -u +%F\ %H:%M) UTC)"
+          for i in 1 2 3 4; do
+            git pull --rebase --autostash origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && exit 0
+            sleep $((i * 10))
+          done
+          exit 1

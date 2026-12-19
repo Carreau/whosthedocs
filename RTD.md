@@ -1,6 +1,8 @@
 # Read the Docs inventory
 
-_Generated 2026-12-18 by `rtd_inventory.py` from public RTD data, certificate-transparency logs and DNS. Raw data: `data/rtd.json`._
+_Generated 2026-12-19 by `rtd_inventory.py` from public RTD data, certificate-transparency logs and DNS. Raw data: `data/rtd.json`._
+
+**Partial crawl:** 490 Read the Docs requests are still pending; the hourly job will keep filling this in.
 
 ## Who to ask
 
