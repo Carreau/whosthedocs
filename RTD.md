@@ -2,7 +2,7 @@
 
 _Generated 2026-12-20 by `rtd_inventory.py` from public RTD data, certificate-transparency logs and DNS. Raw data: `data/rtd.json`._
 
-**Partial crawl:** 208 Read the Docs requests are still pending; the hourly job will keep filling this in.
+**Partial crawl:** 174 Read the Docs requests are still pending; the hourly job will keep filling this in.
 
 ## Who to ask
 
