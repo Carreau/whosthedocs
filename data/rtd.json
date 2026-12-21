@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-21",
- "pending_requests": 127,
+ "pending_requests": 88,
  "projects": [
   {
    "slug": "binderhub",
@@ -2455,6 +2455,49 @@
    "rtd_home": "https://app.readthedocs.org/projects/mdit-py-plugins/"
   },
   {
+   "slug": "mistletoe-ebp",
+   "name": "mistletoe-ebp",
+   "why": "repo:executablebooks/mistletoe-ebp",
+   "repo": "https://github.com/ExecutableBookProject/mistletoe-ebp.git",
+   "docs_url": "https://mistletoe-ebp.readthedocs.io/en/latest/",
+   "canonical_host": "mistletoe-ebp.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2020-03-05",
+   "modified": "2020-03-07",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "cjsewell"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/mistletoe-ebp/"
+  },
+  {
+   "slug": "mybinder",
+   "name": "MyBinder",
+   "why": "repo:jupyterhub/binder",
+   "repo": "https://github.com/jupyterhub/binder",
+   "docs_url": "https://mybinder.readthedocs.io/en/latest/",
+   "canonical_host": "mybinder.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2017-08-18",
+   "modified": "2020-05-26",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "betatim",
+    "choldgraf"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/mybinder/"
+  },
+  {
    "slug": "mybinder-sre",
    "name": "mybinder-SRE",
    "why": "repo:jupyterhub/mybinder.org-deploy",
@@ -2482,6 +2525,29 @@
     "yuvipanda"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/mybinder-sre/"
+  },
+  {
+   "slug": "myst-eps",
+   "name": "myst-enhancement-proposals",
+   "why": "repo:executablebooks/myst-enhancement-proposals",
+   "repo": "https://github.com/executablebooks/myst-enhancement-proposals.git",
+   "docs_url": "https://mep.mystmd.org/en/latest/",
+   "canonical_host": "mep.mystmd.org",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-09-24",
+   "modified": "2023-06-15",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "choldgraf",
+    "cjsewell",
+    "rowanc1"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/myst-eps/"
   },
   {
    "slug": "myst-nb",
@@ -2535,6 +2601,28 @@
     "ebp-bot"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/myst-parser/"
+  },
+  {
+   "slug": "mystmd",
+   "name": "mystmd",
+   "why": "repo:executablebooks/mystmd",
+   "repo": "https://github.com/executablebooks/mystmd",
+   "docs_url": "https://mystmd.org/",
+   "canonical_host": "mystmd.org",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2024-03-14",
+   "modified": "2025-12-10",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "choldgraf",
+    "rowanc1"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/mystmd/"
   },
   {
    "slug": "native-authenticator",
@@ -2804,6 +2892,52 @@
    "rtd_home": "https://app.readthedocs.org/projects/papermill/"
   },
   {
+   "slug": "pytest-jupyter",
+   "name": "pytest-jupyter",
+   "why": "repo:jupyter-server/pytest-jupyter",
+   "repo": "https://github.com/jupyter-server/pytest-jupyter",
+   "docs_url": "https://pytest-jupyter.readthedocs.io/en/main/",
+   "canonical_host": "pytest-jupyter.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2020-11-10",
+   "modified": "2020-11-10",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "zsailer"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/pytest-jupyter/"
+  },
+  {
+   "slug": "pytest-jupyterhub",
+   "name": "pytest-jupyterhub",
+   "why": "repo:jupyterhub/pytest-jupyterhub",
+   "repo": "https://github.com/jupyterhub/pytest-jupyterhub",
+   "docs_url": "https://pytest-jupyterhub.readthedocs.io/en/latest/",
+   "canonical_host": "pytest-jupyterhub.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2023-01-14",
+   "modified": "2023-01-14",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "GeorgianaElena",
+    "Sheila-nk",
+    "consideRatio",
+    "jupyterautomation",
+    "minrk"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/pytest-jupyterhub/"
+  },
+  {
    "slug": "pythreejs",
    "name": "pythreejs",
    "why": "repo:jupyter-widgets/pythreejs",
@@ -2885,6 +3019,27 @@
    "rtd_home": "https://app.readthedocs.org/projects/repo2docker/"
   },
   {
+   "slug": "rst-to-myst",
+   "name": "rst-to-myst",
+   "why": "repo:executablebooks/rst-to-myst",
+   "repo": "https://github.com/executablebooks/rst-to-myst.git",
+   "docs_url": "https://rst-to-myst.readthedocs.io/en/latest/",
+   "canonical_host": "rst-to-myst.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2021-06-25",
+   "modified": "2021-06-25",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "cjsewell"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/rst-to-myst/"
+  },
+  {
    "slug": "scipy-ipython",
    "name": "scipy-ipython",
    "why": "repo:ipython/ipython",
@@ -2906,6 +3061,28 @@
     "kevinaloys"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/scipy-ipython/"
+  },
+  {
+   "slug": "server-side-documents",
+   "name": "server-side-documents",
+   "why": "repo:jupyter-server/server-side-documents",
+   "repo": "https://github.com/jupyter-server/server-side-documents.git",
+   "docs_url": "https://server-side-documents.readthedocs.io/en/latest/",
+   "canonical_host": "server-side-documents.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2026-11-17",
+   "modified": "2026-11-17",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "jarrodmillman",
+    "jasongrout"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/server-side-documents/"
   },
   {
    "slug": "sphinx-book-theme",
@@ -2955,6 +3132,27 @@
     "choldgraf"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/sphinx-comments/"
+  },
+  {
+   "slug": "sphinx-conditional-asset",
+   "name": "Sphinx Conditional Asset",
+   "why": "repo:executablebooks/sphinx-conditional-asset",
+   "repo": "https://github.com/executablebooks/sphinx-conditional-asset",
+   "docs_url": "https://sphinx-conditional-asset.readthedocs.io/en/latest/",
+   "canonical_host": "sphinx-conditional-asset.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2020-10-25",
+   "modified": "2020-10-25",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "choldgraf"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/sphinx-conditional-asset/"
   },
   {
    "slug": "sphinx-copybutton",
@@ -3176,6 +3374,29 @@
     "ebp-bot"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/sphinx-togglebutton/"
+  },
+  {
+   "slug": "terminado",
+   "name": "terminado",
+   "why": "repo:jupyter/terminado",
+   "repo": "https://github.com/jupyter/terminado.git",
+   "docs_url": "https://terminado.readthedocs.io/en/latest/",
+   "canonical_host": "terminado.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2014-10-06",
+   "modified": "2025-01-21",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "blink1073",
+    "jupyterautomation",
+    "takluyver"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/terminado/"
   },
   {
    "slug": "the-littlest-jupyterhub",
@@ -4148,59 +4369,49 @@
   "jupyterlab-pytutor": "https://github.com/jupyterlab-contrib/jupyterlab-pytutor",
   "jupyterlab-tabular-data-editor": "https://github.com/jupytercalpoly/jupyterlab-tabular-data-editor",
   "jupyterlite-pyodide-lock": "https://github.com/deathbeds/jupyterlite-pyodide-lock",
-  "learning-with-jupyterhub": "https://github.com/willingc/learning_with_jupyterhub.git"
+  "learning-with-jupyterhub": "https://github.com/willingc/learning_with_jupyterhub.git",
+  "minimalist-jupyterhub": "https://github.com/willingc/minimalist-jupyterhub",
+  "minrk-ipykernel": "https://github.com/minrk/ipykernel.git",
+  "minrk-ipywidgets": "https://github.com/minrk/ipywidgets",
+  "minrk-jupyter-client": "https://github.com/minrk/jupyter_client.git",
+  "minrk-jupyterhub": "https://github.com/minrk/jupyterhub.git",
+  "minrk-nbconvert": "https://github.com/minrk/nbconvert.git",
+  "minrk-notebook": "https://github.com/minrk/notebook.git",
+  "minrk-yter-": "https://github.com/minrk/jupyter.git",
+  "my-pst-fr": "https://github.com/gabalafou/my-pst.git",
+  "myst-spec": "https://github.com/chrisjsewell/myst-spec.git",
+  "nbconvert-mp": "https://github.com/michaelpacer/nbconvert.git",
+  "oautjh": "https://github.com/GeorgianaElena/oauthenticator.git",
+  "olras": "https://github.com/olras/olras.git",
+  "propertiespy": "https://github.com/seequent/properties.git",
+  "pst-notebook-cell-styling": "https://github.com/gabalafou/pydata-sphinx-theme.git",
+  "ptyprocess": "https://github.com/pexpect/ptyprocess",
+  "pyconde2023-jupyterlite": "https://github.com/jtpio/pyconde-pydata-berlin-2023-jupyterlite-tutorial",
+  "pymablock": "https://gitlab.kwant-project.org/qt/pymablock",
+  "python-code-data": "https://github.com/metadsl/python-code-data",
+  "python-issue-management": "https://github.com/willingc/docs-issue-tracker",
+  "pyvuetify": "https://github.com/pyvuetify/pyvuetify",
+  "react-ipywidgets": "https://github.com/widgetti/reacton",
+  "robotkernel": "https://github.com/robots-from-jupyter/robotkernel.git",
+  "rse-tre-community": "https://github.com/rse-tre/community",
+  "satre-archimate": "https://github.com/sa-tre/satre-archimate.git",
+  "satre-website": "https://github.com/sa-tre/satre-website.git",
+  "scipy-2022-jupyterlite-virtual-poster": "https://github.com/jtpio/scipy-2022-virtual-poster",
+  "specifications": "https://github.com/mongodb/specifications.git",
+  "sphinxcontrib-jupyter": "https://github.com/QuantEcon/sphinxcontrib-jupyter",
+  "sqlite3-hat": "https://codeberg.org/takluyver/sqlite3_hat.git",
+  "test-binderhub": "https://github.com/willingc/binderhub",
+  "test-jupyter": "https://github.com/willingc/jupyter.git",
+  "test-jupyterhub": "https://github.com/willingc/jupyterhub",
+  "test-jupyterhub-teaching": "https://github.com/willingc/jupyterhub-deploy-teaching.git",
+  "test-jupyterkernelgateway": "https://github.com/willingc/kernel_gateway.git",
+  "test-mybinder-deploy": "https://github.com/willingc/mybinder.org-deploy",
+  "test-nbconvertreturns": "https://github.com/willingc/nbconvert",
+  "test-notebook": "https://github.com/willingc/notebook.git",
+  "test-qtconsole-cw": "https://github.com/willingc/qtconsole.git",
+  "test-r2d": "https://github.com/willingc/repo2docker"
  },
  "pending_slugs": [
-  "minimalist-jupyterhub",
-  "minrk-ipykernel",
-  "minrk-ipywidgets",
-  "minrk-jupyter-client",
-  "minrk-jupyterhub",
-  "minrk-nbconvert",
-  "minrk-notebook",
-  "minrk-yter-",
-  "mistletoe-ebp",
-  "my-pst-fr",
-  "mybinder",
-  "myst-eps",
-  "myst-spec",
-  "mystmd",
-  "nbconvert-mp",
-  "oautjh",
-  "olras",
-  "propertiespy",
-  "pst-notebook-cell-styling",
-  "ptyprocess",
-  "pyconde2023-jupyterlite",
-  "pymablock",
-  "pytest-jupyter",
-  "pytest-jupyterhub",
-  "python-code-data",
-  "python-issue-management",
-  "pyvuetify",
-  "react-ipywidgets",
-  "robotkernel",
-  "rse-tre-community",
-  "rst-to-myst",
-  "satre-archimate",
-  "satre-website",
-  "scipy-2022-jupyterlite-virtual-poster",
-  "server-side-documents",
-  "specifications",
-  "sphinx-conditional-asset",
-  "sphinxcontrib-jupyter",
-  "sqlite3-hat",
-  "terminado",
-  "test-binderhub",
-  "test-jupyter",
-  "test-jupyterhub",
-  "test-jupyterhub-teaching",
-  "test-jupyterkernelgateway",
-  "test-mybinder-deploy",
-  "test-nbconvertreturns",
-  "test-notebook",
-  "test-qtconsole-cw",
-  "test-r2d",
   "test-zerotojh",
   "testpath",
   "testtrait",
