@@ -1,8 +1,8 @@
 # Read the Docs inventory
 
-_Generated 2026-12-20 by `rtd_inventory.py` from public RTD data, certificate-transparency logs and DNS. Raw data: `data/rtd.json`._
+_Generated 2026-12-21 by `rtd_inventory.py` from public RTD data, certificate-transparency logs and DNS. Raw data: `data/rtd.json`._
 
-**Partial crawl:** 174 Read the Docs requests are still pending; the hourly job will keep filling this in.
+**Partial crawl:** 143 Read the Docs requests are still pending; the hourly job will keep filling this in.
 
 ## Who to ask
 
@@ -10,42 +10,46 @@ RTD admins ranked by how many in-scope projects they can administer (RTD usernam
 
 | RTD user | # projects | projects |
 |---|---|---|
-| [jupyterautomation](https://app.readthedocs.org/profiles/jupyterautomation/) | 38 | binderhub, ipykernel, ipywidgets, jupyter, jupyter-client, jupyter-console, jupyter-core, jupyter-docker-stacks, jupyter-enterprise-gateway, jupyter-events, jupyter-notebook, jupyter-releaser, jupyter-server, jupyter-server-proxy, jupyter-server-terminals, jupyter-sphinx, jupyterhub, jupyterhub-deploy-teaching, jupyterhub-dockerspawner, jupyterhub-kubespawner, jupyterhub-team-compass, jupyterhub-traefik-proxy, jupyterhub-tutorial, jupyterlab, jupyterlab-benchmarks, jupyterlab-server, ltiauthenticator, lumino, mybinder-sre, nbconvert, nbdime, nbformat, nbgitpuller, oauthenticator, repo2docker, the-littlest-jupyterhub, traitlets, zero-to-jupyterhub |
-| [choldgraf](https://app.readthedocs.org/profiles/choldgraf/) | 34 | binderhub, executablebookproject, executablebooks-team-compass, executive-council-team-compass, jupyter, jupyter-book, jupyter-notebook, jupyter-server-proxy, jupyterhub, jupyterhub-dockerspawner, jupyterhub-kubespawner, jupyterhub-team-compass, jupyterhub-traefik-proxy, jupyterhub-yarnspawner, jupyterlab-benchmarks, jupytext, ltiauthenticator, markdown-it-py, mybinder-sre, myst-nb, myst-parser, nbgitpuller, oauthenticator, repo2docker, sphinx-book-theme, sphinx-comments, sphinx-copybutton, sphinx-design, sphinx-proof, sphinx-thebe, sphinx-togglebutton, the-littlest-jupyterhub, thebe, zero-to-jupyterhub |
+| [jupyterautomation](https://app.readthedocs.org/profiles/jupyterautomation/) | 39 | binderhub, ipykernel, ipywidgets, jupyter, jupyter-accessibility, jupyter-client, jupyter-console, jupyter-core, jupyter-docker-stacks, jupyter-enterprise-gateway, jupyter-events, jupyter-notebook, jupyter-releaser, jupyter-server, jupyter-server-proxy, jupyter-server-terminals, jupyter-sphinx, jupyterhub, jupyterhub-deploy-teaching, jupyterhub-dockerspawner, jupyterhub-kubespawner, jupyterhub-team-compass, jupyterhub-traefik-proxy, jupyterhub-tutorial, jupyterlab, jupyterlab-benchmarks, jupyterlab-server, ltiauthenticator, lumino, mybinder-sre, nbconvert, nbdime, nbformat, nbgitpuller, oauthenticator, repo2docker, the-littlest-jupyterhub, traitlets, zero-to-jupyterhub |
+| [choldgraf](https://app.readthedocs.org/profiles/choldgraf/) | 38 | binderhub, ebp-sphinx-examples, ebp-sphinx-exercise, executablebookproject, executablebooks-team-compass, executive-council-team-compass, github-activity, jupyter, jupyter-accessibility, jupyter-book, jupyter-notebook, jupyter-server-proxy, jupyterhub, jupyterhub-dockerspawner, jupyterhub-kubespawner, jupyterhub-team-compass, jupyterhub-traefik-proxy, jupyterhub-yarnspawner, jupyterlab-benchmarks, jupytext, ltiauthenticator, markdown-it-py, mybinder-sre, myst-nb, myst-parser, nbgitpuller, oauthenticator, repo2docker, sphinx-book-theme, sphinx-comments, sphinx-copybutton, sphinx-design, sphinx-proof, sphinx-thebe, sphinx-togglebutton, the-littlest-jupyterhub, thebe, zero-to-jupyterhub |
 | [minrk](https://app.readthedocs.org/profiles/minrk/) | 33 | binderhub, ipykernel, ipython, ipywidgets, jupyter, jupyter-client, jupyter-console, jupyter-core, jupyter-docker-stacks, jupyter-notebook, jupyter-server, jupyter-server-proxy, jupyterhub, jupyterhub-deploy-teaching, jupyterhub-dockerspawner, jupyterhub-kubespawner, jupyterhub-team-compass, jupyterhub-traefik-proxy, jupyterhub-tutorial, jupyterlab-benchmarks, ltiauthenticator, mybinder-sre, nbconvert, nbdime, nbformat, nbgitpuller, oauthenticator, qtconsole, repo2docker, the-littlest-jupyterhub, thebe, traitlets, zero-to-jupyterhub |
-| [willingc](https://app.readthedocs.org/profiles/willingc/) | 31 | binderhub, ipython, ipywidgets, jupyter, jupyter-client, jupyter-core, jupyter-dashboards-layout, jupyter-docker-stacks, jupyter-kernel-gateway, jupyter-notebook, jupyter-server, jupyterhub, jupyterhub-deploy-teaching, jupyterhub-kubespawner, jupyterhub-team-compass, jupyterhub-tutorial, jupyterhub-yarnspawner, jupyterlab-benchmarks, mybinder-sre, nbclient, nbconvert, nbdime, nbformat, nbgrader, oauthenticator, papermill, qtconsole, repo2docker, the-littlest-jupyterhub, traitlets, zero-to-jupyterhub |
-| [consideRatio](https://app.readthedocs.org/profiles/consideRatio/) | 18 | binderhub, jupyter-docker-stacks, jupyter-docker-stacks-es, jupyter-docker-stacks-it, jupyter-docker-stacks-pt-br, jupyter-docker-stacks-zh, jupyter-server-proxy, jupyterhub, jupyterhub-dockerspawner, jupyterhub-kubespawner, jupyterhub-team-compass, jupyterhub-traefik-proxy, ltiauthenticator, native-authenticator, oauthenticator, repo2docker, the-littlest-jupyterhub, zero-to-jupyterhub |
-| [cjsewell](https://app.readthedocs.org/profiles/cjsewell/) | 17 | executablebookproject, jupyter-book, jupyter-cache, markdown-it-py, mdit-py-plugins, myst-nb, myst-parser, sphinx-book-theme, sphinx-copybutton, sphinx-design, sphinx-external-toc, sphinx-panels, sphinx-proof, sphinx-tabs, sphinx-thebe, sphinx-togglebutton, thebe |
-| [blink1073](https://app.readthedocs.org/profiles/blink1073/) | 16 | jupyter-client, jupyter-console, jupyter-core, jupyter-enterprise-gateway, jupyter-events, jupyter-notebook, jupyter-releaser, jupyter-server, jupyter-server-terminals, jupyter-sphinx, jupyterlab-benchmarks, jupyterlab-server, lumino, nbconvert, nbformat, traitlets |
-| [yuvipanda](https://app.readthedocs.org/profiles/yuvipanda/) | 15 | binderhub, jupyter-events, jupyter-server-proxy, jupyter-telemetry, jupyterhub, jupyterhub-dockerspawner, jupyterhub-kubespawner, jupyterhub-team-compass, jupyterhub-traefik-proxy, ltiauthenticator, mybinder-sre, oauthenticator, repo2docker, the-littlest-jupyterhub, zero-to-jupyterhub |
+| [willingc](https://app.readthedocs.org/profiles/willingc/) | 33 | binderhub, ipython, ipywidgets, jupyter, jupyter-accessibility, jupyter-alabaster-theme, jupyter-client, jupyter-core, jupyter-dashboards-layout, jupyter-docker-stacks, jupyter-kernel-gateway, jupyter-notebook, jupyter-server, jupyterhub, jupyterhub-deploy-teaching, jupyterhub-kubespawner, jupyterhub-team-compass, jupyterhub-tutorial, jupyterhub-yarnspawner, jupyterlab-benchmarks, mybinder-sre, nbclient, nbconvert, nbdime, nbformat, nbgrader, oauthenticator, papermill, qtconsole, repo2docker, the-littlest-jupyterhub, traitlets, zero-to-jupyterhub |
+| [consideRatio](https://app.readthedocs.org/profiles/consideRatio/) | 19 | binderhub, github-activity, jupyter-docker-stacks, jupyter-docker-stacks-es, jupyter-docker-stacks-it, jupyter-docker-stacks-pt-br, jupyter-docker-stacks-zh, jupyter-server-proxy, jupyterhub, jupyterhub-dockerspawner, jupyterhub-kubespawner, jupyterhub-team-compass, jupyterhub-traefik-proxy, ltiauthenticator, native-authenticator, oauthenticator, repo2docker, the-littlest-jupyterhub, zero-to-jupyterhub |
+| [cjsewell](https://app.readthedocs.org/profiles/cjsewell/) | 18 | ebp-sphinx-exercise, executablebookproject, jupyter-book, jupyter-cache, markdown-it-py, mdit-py-plugins, myst-nb, myst-parser, sphinx-book-theme, sphinx-copybutton, sphinx-design, sphinx-external-toc, sphinx-panels, sphinx-proof, sphinx-tabs, sphinx-thebe, sphinx-togglebutton, thebe |
+| [blink1073](https://app.readthedocs.org/profiles/blink1073/) | 18 | hatch-jupyter-builder, jupyter-accessibility, jupyter-client, jupyter-console, jupyter-core, jupyter-enterprise-gateway, jupyter-events, jupyter-notebook, jupyter-releaser, jupyter-server, jupyter-server-terminals, jupyter-sphinx, jupyterlab-benchmarks, jupyterlab-server, lumino, nbconvert, nbformat, traitlets |
+| [yuvipanda](https://app.readthedocs.org/profiles/yuvipanda/) | 16 | binderhub, ipynb, jupyter-events, jupyter-server-proxy, jupyter-telemetry, jupyterhub, jupyterhub-dockerspawner, jupyterhub-kubespawner, jupyterhub-team-compass, jupyterhub-traefik-proxy, ltiauthenticator, mybinder-sre, oauthenticator, repo2docker, the-littlest-jupyterhub, zero-to-jupyterhub |
+| [ebp-bot](https://app.readthedocs.org/profiles/ebp-bot/) | 14 | ebp-sphinx-exercise, executablebookproject, jupyter-cache, markdown-it-py, mdit-py-plugins, myst-nb, myst-parser, sphinx-book-theme, sphinx-copybutton, sphinx-external-toc, sphinx-panels, sphinx-proof, sphinx-tabs, sphinx-togglebutton |
 | [takluyver](https://app.readthedocs.org/profiles/takluyver/) | 14 | ipykernel, ipython, ipywidgets, jupyter, jupyter-client, jupyter-console, jupyter-core, jupyter-notebook, jupyterhub, jupyterlab-benchmarks, nbconvert, nbformat, qtconsole, traitlets |
-| [ebp-bot](https://app.readthedocs.org/profiles/ebp-bot/) | 13 | executablebookproject, jupyter-cache, markdown-it-py, mdit-py-plugins, myst-nb, myst-parser, sphinx-book-theme, sphinx-copybutton, sphinx-external-toc, sphinx-panels, sphinx-proof, sphinx-tabs, sphinx-togglebutton |
-| [carreau](https://app.readthedocs.org/profiles/carreau/) | 12 | ipykernel, ipython, ipywidgets, jupyter, jupyter-client, jupyter-notebook, jupyterhub, jupyterlab-benchmarks, mybinder-sre, nbconvert, qtconsole, traitlets |
-| [jtpio](https://app.readthedocs.org/profiles/jtpio/) | 10 | jupyter-ai, jupyter-notebook, jupyter-releaser, jupyterlab, jupyterlab-server, jupyterlite, jupyterlite-pyodide-kernel, jupyterlite-sphinx, lumino, voila |
-| [jasongrout](https://app.readthedocs.org/profiles/jasongrout/) | 9 | executive-council-team-compass, ipywidgets, jupyter-ai, jupyter-releaser, jupyterlab, jupyterlab-benchmarks, jupyterlite, jupyterlite-pyodide-kernel, traittypes |
+| [carreau](https://app.readthedocs.org/profiles/carreau/) | 13 | ipykernel, ipynb, ipython, ipywidgets, jupyter, jupyter-client, jupyter-notebook, jupyterhub, jupyterlab-benchmarks, mybinder-sre, nbconvert, qtconsole, traitlets |
+| [jtpio](https://app.readthedocs.org/profiles/jtpio/) | 12 | jupyter-ai, jupyter-ai-lite, jupyter-chat, jupyter-notebook, jupyter-releaser, jupyterlab, jupyterlab-server, jupyterlite, jupyterlite-pyodide-kernel, jupyterlite-sphinx, lumino, voila |
+| [jasongrout](https://app.readthedocs.org/profiles/jasongrout/) | 11 | executive-council-team-compass, ipymidicontrols, ipywidgets, jupyter-ai, jupyter-community-committee, jupyter-releaser, jupyterlab, jupyterlab-benchmarks, jupyterlite, jupyterlite-pyodide-kernel, traittypes |
 | [SylvainCorlay](https://app.readthedocs.org/profiles/SylvainCorlay/) | 8 | ipywidgets, nbgrader, pythreejs, traittypes, voila, xeus, xeus-cling, xeus-python |
 | [parente](https://app.readthedocs.org/profiles/parente/) | 8 | jupyter, jupyter-dashboards-layout, jupyter-docker-stacks, jupyter-docker-stacks-es, jupyter-docker-stacks-it, jupyter-docker-stacks-pt-br, jupyter-docker-stacks-zh, jupyter-kernel-gateway |
 | [GeorgianaElena](https://app.readthedocs.org/profiles/GeorgianaElena/) | 8 | jupyter-server-proxy, jupyterhub, jupyterhub-dockerspawner, jupyterhub-kubespawner, jupyterhub-traefik-proxy, oauthenticator, the-littlest-jupyterhub, zero-to-jupyterhub |
 | [betatim](https://app.readthedocs.org/profiles/betatim/) | 7 | binderhub, jupyterhub-kubespawner, jupyterhub-team-compass, mybinder-sre, repo2docker, the-littlest-jupyterhub, zero-to-jupyterhub |
+| [manics](https://app.readthedocs.org/profiles/manics/) | 7 | chartpress, jupyterhub, jupyterhub-dockerspawner, jupyterhub-kubespawner, ltiauthenticator, oauthenticator, zero-to-jupyterhub |
+| [krassowski](https://app.readthedocs.org/profiles/krassowski/) | 7 | eslint-plugin, jupyterlab, jupyterlab-lsp, jupyterlab-realtime-collaboration, jupyterlab-server, lumino, nbdime |
+| [ellisonbg](https://app.readthedocs.org/profiles/ellisonbg/) | 7 | executive-council-team-compass, ipywidgets, jupyter, jupyter-alabaster-theme, jupyterhub, jupyterlab-benchmarks, traitlets |
 | [fcollonval](https://app.readthedocs.org/profiles/fcollonval/) | 7 | jupyter-ydoc, jupyterlab, jupyterlab-benchmarks, jupyterlab-realtime-collaboration, jupyterlab-rtc, jupyterlab-server, lumino |
 | [martinRenou](https://app.readthedocs.org/profiles/martinRenou/) | 7 | jupyterlite, jupyterlite-pyodide-kernel, jupyterlite-sphinx, voila, xeus, xeus-cling, xeus-python |
-| [ellisonbg](https://app.readthedocs.org/profiles/ellisonbg/) | 6 | executive-council-team-compass, ipywidgets, jupyter, jupyterhub, jupyterlab-benchmarks, traitlets |
-| [manics](https://app.readthedocs.org/profiles/manics/) | 6 | jupyterhub, jupyterhub-dockerspawner, jupyterhub-kubespawner, ltiauthenticator, oauthenticator, zero-to-jupyterhub |
-| [krassowski](https://app.readthedocs.org/profiles/krassowski/) | 6 | jupyterlab, jupyterlab-lsp, jupyterlab-realtime-collaboration, jupyterlab-server, lumino, nbdime |
 | [zsailer](https://app.readthedocs.org/profiles/zsailer/) | 5 | jupyter-ai, jupyter-events, jupyter-releaser, jupyter-server, jupyter-telemetry |
 | [mathbunnyru](https://app.readthedocs.org/profiles/mathbunnyru/) | 5 | jupyter-docker-stacks, jupyter-docker-stacks-es, jupyter-docker-stacks-it, jupyter-docker-stacks-pt-br, jupyter-docker-stacks-zh |
 | [kevin-bates](https://app.readthedocs.org/profiles/kevin-bates/) | 5 | jupyter-enterprise-gateway, jupyter-kernel-gateway, jupyter-notebook, jupyter-server, nbformat |
+| [mmcky](https://app.readthedocs.org/profiles/mmcky/) | 4 | ebp-sphinx-exercise, jupyter-book, sphinx-jupyterbook-latex, sphinx-proof |
 | [jdfreder](https://app.readthedocs.org/profiles/jdfreder/) | 4 | ipywidgets, jupyter, jupyter-notebook, traitlets |
 | [MSeal](https://app.readthedocs.org/profiles/MSeal/) | 4 | jupyter-client, nbclient, nbconvert, papermill |
 | [jmabille](https://app.readthedocs.org/profiles/jmabille/) | 4 | xeus, xeus-cling, xeus-sqlite, xeus-zmq |
 | [maartenbreddels](https://app.readthedocs.org/profiles/maartenbreddels/) | 3 | ipywidgets, traittypes, voila |
 | [dlqqq](https://app.readthedocs.org/profiles/dlqqq/) | 3 | jupyter-ai, jupyter-scheduler, jupyter-server-fileid |
-| [mmcky](https://app.readthedocs.org/profiles/mmcky/) | 3 | jupyter-book, sphinx-jupyterbook-latex, sphinx-proof |
+| [brichet](https://app.readthedocs.org/profiles/brichet/) | 3 | jupyter-ai-lite, jupyter-chat, nbgrader |
 | [davidbrochart](https://app.readthedocs.org/profiles/davidbrochart/) | 3 | jupyter-client, jupyter-ydoc, nbclient |
 | [jhamrick](https://app.readthedocs.org/profiles/jhamrick/) | 3 | jupyterhub-deploy-teaching, nbconvert, nbgrader |
 | [echarles](https://app.readthedocs.org/profiles/echarles/) | 3 | jupyterlab-benchmarks, jupyterlab-rtc, nbclassic |
 | [bollwyvl](https://app.readthedocs.org/profiles/bollwyvl/) | 3 | jupyterlab-lsp, jupyterlite, jupyterlite-pyodide-kernel |
+| [agoose77](https://app.readthedocs.org/profiles/agoose77/) | 2 | ebp-sphinx-exercise, jupyter-book |
+| [najuzilu](https://app.readthedocs.org/profiles/najuzilu/) | 2 | ebp-sphinx-exercise, sphinx-proof |
 | [gnestor](https://app.readthedocs.org/profiles/gnestor/) | 2 | ipywidgets, jupyter-notebook |
+| [RRosio](https://app.readthedocs.org/profiles/RRosio/) | 2 | jupyter-community-committee, nbclassic |
 | [marc.wouts](https://app.readthedocs.org/profiles/marc.wouts/) | 2 | jupyter-kernel-gateway, jupytext |
 | [hbcarlos](https://app.readthedocs.org/profiles/hbcarlos/) | 2 | jupyter-ydoc, voila-gridstack |
 | [goanpeca](https://app.readthedocs.org/profiles/goanpeca/) | 2 | jupyterlab-benchmarks, jupyterlab-rtc |
@@ -53,11 +57,15 @@ RTD admins ranked by how many in-scope projects they can administer (RTD usernam
 | [bsipocz](https://app.readthedocs.org/profiles/bsipocz/) | 2 | myst-nb, sphinx-book-theme |
 | [vidartf](https://app.readthedocs.org/profiles/vidartf/) | 2 | nbdime, pythreejs |
 | [rowanc1](https://app.readthedocs.org/profiles/rowanc1/) | 2 | sphinx-thebe, thebe |
+| [AakashGfude](https://app.readthedocs.org/profiles/AakashGfude/) | 1 | ebp-sphinx-exercise |
+| [Darshan808](https://app.readthedocs.org/profiles/Darshan808/) | 1 | eslint-plugin |
 | [pi](https://app.readthedocs.org/profiles/pi/) | 1 | ipython |
 | [pbugnion](https://app.readthedocs.org/profiles/pbugnion/) | 1 | ipywidgets |
 | [ivanov](https://app.readthedocs.org/profiles/ivanov/) | 1 | jupyter |
+| [tonyfast](https://app.readthedocs.org/profiles/tonyfast/) | 1 | jupyter-accessibility |
+| [trallard](https://app.readthedocs.org/profiles/trallard/) | 1 | jupyter-accessibility |
 | [jarrodmillman](https://app.readthedocs.org/profiles/jarrodmillman/) | 1 | jupyter-ai |
-| [agoose77](https://app.readthedocs.org/profiles/agoose77/) | 1 | jupyter-book |
+| [mfisher87](https://app.readthedocs.org/profiles/mfisher87/) | 1 | jupyter-community-committee |
 | [akchinSTC](https://app.readthedocs.org/profiles/akchinSTC/) | 1 | jupyter-enterprise-gateway |
 | [kierstenstokes](https://app.readthedocs.org/profiles/kierstenstokes/) | 1 | jupyter-enterprise-gateway |
 | [lresende](https://app.readthedocs.org/profiles/lresende/) | 1 | jupyter-enterprise-gateway |
@@ -74,36 +82,46 @@ RTD admins ranked by how many in-scope projects they can administer (RTD usernam
 | [gabalafou](https://app.readthedocs.org/profiles/gabalafou/) | 1 | lumino |
 | [lambdaTotoro](https://app.readthedocs.org/profiles/lambdaTotoro/) | 1 | native-authenticator |
 | [leportella](https://app.readthedocs.org/profiles/leportella/) | 1 | native-authenticator |
-| [RRosio](https://app.readthedocs.org/profiles/RRosio/) | 1 | nbclassic |
 | [martinal](https://app.readthedocs.org/profiles/martinal/) | 1 | nbdime |
 | [BertR](https://app.readthedocs.org/profiles/BertR/) | 1 | nbgrader |
-| [brichet](https://app.readthedocs.org/profiles/brichet/) | 1 | nbgrader |
 | [rgbkrk](https://app.readthedocs.org/profiles/rgbkrk/) | 1 | papermill |
 | [ccordoba12](https://app.readthedocs.org/profiles/ccordoba12/) | 1 | qtconsole |
 | [kevinaloys](https://app.readthedocs.org/profiles/kevinaloys/) | 1 | scipy-ipython |
-| [najuzilu](https://app.readthedocs.org/profiles/najuzilu/) | 1 | sphinx-proof |
 | [stevejpurves](https://app.readthedocs.org/profiles/stevejpurves/) | 1 | thebe |
 
-## Projects with a single admin (9)
+## Projects with a single admin (13)
 
-`executablebooks-team-compass` (choldgraf), `jupyter-scheduler` (dlqqq), `jupyter-server-fileid` (dlqqq), `scipy-ipython` (kevinaloys), `sphinx-comments` (choldgraf), `sphinx-jupyterbook-latex` (mmcky), `voila-gridstack` (hbcarlos), `xeus-sqlite` (jmabille), `xeus-zmq` (jmabille)
+`chartpress` (manics), `ebp-sphinx-examples` (choldgraf), `executablebooks-team-compass` (choldgraf), `hatch-jupyter-builder` (blink1073), `ipymidicontrols` (jasongrout), `jupyter-scheduler` (dlqqq), `jupyter-server-fileid` (dlqqq), `scipy-ipython` (kevinaloys), `sphinx-comments` (choldgraf), `sphinx-jupyterbook-latex` (mmcky), `voila-gridstack` (hbcarlos), `xeus-sqlite` (jmabille), `xeus-zmq` (jmabille)
 
-## Projects (95)
+## Projects (108)
 
 | project | docs | repo | admins | last build | in scope because |
 |---|---|---|---|---|---|
 | [binderhub](https://app.readthedocs.org/projects/binderhub/) | [binderhub.readthedocs.io](https://binderhub.readthedocs.io/en/latest/) | jupyterhub/binderhub | betatim, choldgraf, consideRatio, jupyterautomation, minrk, willingc, yuvipanda | 2026-12-18 | repo:jupyterhub/binderhub |
+| [chartpress](https://app.readthedocs.org/projects/chartpress/) | [chartpress.readthedocs.io](https://chartpress.readthedocs.io/en/latest/) | jupyterhub/chartpress | manics | pending | repo:jupyterhub/chartpress |
+| [ebp-sphinx-examples](https://app.readthedocs.org/projects/ebp-sphinx-examples/) | [ebp-sphinx-examples.readthedocs.io](https://ebp-sphinx-examples.readthedocs.io/en/latest/) | executablebooks/sphinx-examples | choldgraf | pending | repo:executablebooks/sphinx-examples |
+| [ebp-sphinx-exercise](https://app.readthedocs.org/projects/ebp-sphinx-exercise/) | [ebp-sphinx-exercise.readthedocs.io](https://ebp-sphinx-exercise.readthedocs.io/en/latest/) | executablebooks/sphinx-exercise | AakashGfude, agoose77, choldgraf, cjsewell, ebp-bot, mmcky, najuzilu | pending | repo:executablebooks/sphinx-exercise |
+| [eslint-plugin](https://app.readthedocs.org/projects/eslint-plugin/) | [eslint-plugin.readthedocs.io](https://eslint-plugin.readthedocs.io/en/latest/) | jupyterlab/eslint-plugin | Darshan808, krassowski | pending | repo:jupyterlab/eslint-plugin |
 | [executablebookproject](https://app.readthedocs.org/projects/executablebookproject/) | [executablebooks.org](https://executablebooks.org/en/latest/) | executablebooks/meta | choldgraf, cjsewell, ebp-bot | 2026-08-02 ✗ | repo:executablebooks/meta |
 | [executablebooks-team-compass](https://app.readthedocs.org/projects/executablebooks-team-compass/) | [compass.executablebooks.org](https://compass.executablebooks.org/en/latest/) | executablebooks/team-compass | choldgraf | 2023-11-28 | repo:executablebooks/team-compass |
 | [executive-council-team-compass](https://app.readthedocs.org/projects/executive-council-team-compass/) | [ec.jupyter.org](https://ec.jupyter.org/) | jupyter-governance/ec-team-compass | choldgraf, ellisonbg, jasongrout | 2026-10-09 | repo:jupyter-governance/ec-team-compass |
+| [github-activity](https://app.readthedocs.org/projects/github-activity/) | [github-activity.readthedocs.io](https://github-activity.readthedocs.io/en/latest/) | executablebooks/github-activity | choldgraf, consideRatio | pending | repo:executablebooks/github-activity |
+| [hatch-jupyter-builder](https://app.readthedocs.org/projects/hatch-jupyter-builder/) | [hatch-jupyter-builder.readthedocs.io](https://hatch-jupyter-builder.readthedocs.io/en/latest/) | jupyterlab/hatch-jupyter-builder | blink1073 | pending | repo:jupyterlab/hatch-jupyter-builder |
 | [ipykernel](https://app.readthedocs.org/projects/ipykernel/) | [ipykernel.readthedocs.io](https://ipykernel.readthedocs.io/en/stable/) | ipython/ipykernel | carreau, jupyterautomation, minrk, takluyver | 2026-12-14 | repo:ipython/ipykernel |
+| [ipymidicontrols](https://app.readthedocs.org/projects/ipymidicontrols/) | [ipymidicontrols.readthedocs.io](https://ipymidicontrols.readthedocs.io/en/latest/) | jupyter-widgets/midicontrols | jasongrout | pending | repo:jupyter-widgets/midicontrols |
+| [ipynb](https://app.readthedocs.org/projects/ipynb/) | [ipynb.readthedocs.io](https://ipynb.readthedocs.io/en/stable/) | ipython/ipynb | carreau, yuvipanda | pending | repo:ipython/ipynb |
 | [ipython](https://app.readthedocs.org/projects/ipython/) | [ipython.readthedocs.io](https://ipython.readthedocs.io/en/stable/) | ipython/ipython | carreau, minrk, pi, takluyver, willingc | 2026-12-17 | repo:ipython/ipython |
 | [ipywidgets](https://app.readthedocs.org/projects/ipywidgets/) | [ipywidgets.readthedocs.io](https://ipywidgets.readthedocs.io/en/stable/) | jupyter-widgets/ipywidgets | SylvainCorlay, carreau, ellisonbg, gnestor, jasongrout, jdfreder, jupyterautomation, maartenbreddels, minrk, pbugnion, takluyver, willingc | 2026-12-11 | repo:jupyter-widgets/ipywidgets |
 | [jupyter](https://app.readthedocs.org/projects/jupyter/) | [docs.jupyter.org](https://docs.jupyter.org/en/latest/) | jupyter/jupyter | carreau, choldgraf, ellisonbg, ivanov, jdfreder, jupyterautomation, minrk, parente, takluyver, willingc | 2026-11-20 | repo:jupyter/jupyter |
+| [jupyter-accessibility](https://app.readthedocs.org/projects/jupyter-accessibility/) | [jupyter-accessibility.readthedocs.io](https://jupyter-accessibility.readthedocs.io/en/latest/) | jupyter/accessibility | blink1073, choldgraf, jupyterautomation, tonyfast, trallard, willingc | pending | repo:jupyter/accessibility |
 | [jupyter-ai](https://app.readthedocs.org/projects/jupyter-ai/) | [jupyter-ai.readthedocs.io](https://jupyter-ai.readthedocs.io/en/stable/) | jupyterlab/jupyter-ai | dlqqq, jarrodmillman, jasongrout, jtpio, zsailer | 2026-12-17 | repo:jupyterlab/jupyter-ai |
+| [jupyter-ai-lite](https://app.readthedocs.org/projects/jupyter-ai-lite/) | [jupyter-ai-lite.readthedocs.io](https://jupyter-ai-lite.readthedocs.io/en/latest/) | jupyterlab/jupyter-ai-lite | brichet, jtpio | pending | repo:jupyterlab/jupyter-ai-lite |
+| [jupyter-alabaster-theme](https://app.readthedocs.org/projects/jupyter-alabaster-theme/) | [jupyter-alabaster-theme.readthedocs.io](https://jupyter-alabaster-theme.readthedocs.io/en/latest/) | jupyter/jupyter-alabaster-theme | ellisonbg, willingc | pending | repo:jupyter/jupyter-alabaster-theme |
 | [jupyter-book](https://app.readthedocs.org/projects/jupyter-book/) | [jupyter-book.readthedocs.io](https://jupyter-book.readthedocs.io/stable/) | jupyter-book/jupyter-book | agoose77, choldgraf, cjsewell, mmcky | 2026-12-17 | repo:jupyter-book/jupyter-book |
 | [jupyter-cache](https://app.readthedocs.org/projects/jupyter-cache/) | [jupyter-cache.readthedocs.io](https://jupyter-cache.readthedocs.io/en/latest/) | executablebooks/jupyter-cache | cjsewell, ebp-bot | 2026-12-10 | repo:executablebooks/jupyter-cache |
+| [jupyter-chat](https://app.readthedocs.org/projects/jupyter-chat/) | [jupyter-chat.readthedocs.io](https://jupyter-chat.readthedocs.io/en/latest/) | jupyterlab/jupyter-chat | brichet, jtpio | pending | repo:jupyterlab/jupyter-chat |
 | [jupyter-client](https://app.readthedocs.org/projects/jupyter-client/) | [jupyter-client.readthedocs.io](https://jupyter-client.readthedocs.io/en/stable/) | jupyter/jupyter_client | MSeal, blink1073, carreau, davidbrochart, jupyterautomation, minrk, takluyver, willingc | 2026-12-18 | repo:jupyter/jupyter_client |
+| [jupyter-community-committee](https://app.readthedocs.org/projects/jupyter-community-committee/) | [jupyter-community-committee.readthedocs.io](https://jupyter-community-committee.readthedocs.io/en/latest/) | jupyter/community-committee | RRosio, jasongrout, mfisher87 | pending | repo:jupyter/community-committee |
 | [jupyter-console](https://app.readthedocs.org/projects/jupyter-console/) | [jupyter-console.readthedocs.io](https://jupyter-console.readthedocs.io/en/latest/) | jupyter/jupyter_console | blink1073, jupyterautomation, minrk, takluyver | 2018-10-15 | repo:jupyter/jupyter_console |
 | [jupyter-core](https://app.readthedocs.org/projects/jupyter-core/) | [jupyter-core.readthedocs.io](https://jupyter-core.readthedocs.io/en/latest/) | jupyter/jupyter_core | blink1073, jupyterautomation, minrk, takluyver, willingc | 2026-12-09 | repo:jupyter/jupyter_core |
 | [jupyter-dashboards-layout](https://app.readthedocs.org/projects/jupyter-dashboards-layout/) | [jupyter-dashboards-layout.readthedocs.io](https://jupyter-dashboards-layout.readthedocs.io/en/latest/) | jupyter-incubator/dashboards | parente, willingc | 2017-10-10 | repo:jupyter-incubator/dashboards |

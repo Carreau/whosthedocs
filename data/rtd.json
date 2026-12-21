@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-20",
- "pending_requests": 174,
+ "generated": "2026-12-21",
+ "pending_requests": 143,
  "projects": [
   {
    "slug": "binderhub",
@@ -30,6 +30,97 @@
     "yuvipanda"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/binderhub/"
+  },
+  {
+   "slug": "chartpress",
+   "name": "chartpress",
+   "why": "repo:jupyterhub/chartpress",
+   "repo": "https://github.com/jupyterhub/chartpress.git",
+   "docs_url": "https://chartpress.readthedocs.io/en/latest/",
+   "canonical_host": "chartpress.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2025-08-21",
+   "modified": "2025-09-16",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "manics"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/chartpress/"
+  },
+  {
+   "slug": "ebp-sphinx-examples",
+   "name": "ebp-sphinx-examples",
+   "why": "repo:executablebooks/sphinx-examples",
+   "repo": "https://github.com/executablebooks/sphinx-examples",
+   "docs_url": "https://ebp-sphinx-examples.readthedocs.io/en/latest/",
+   "canonical_host": "ebp-sphinx-examples.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-04-29",
+   "modified": "2022-04-29",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "choldgraf"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/ebp-sphinx-examples/"
+  },
+  {
+   "slug": "ebp-sphinx-exercise",
+   "name": "ebp-sphinx-exercise",
+   "why": "repo:executablebooks/sphinx-exercise",
+   "repo": "https://github.com/executablebooks/sphinx-exercise.git",
+   "docs_url": "https://ebp-sphinx-exercise.readthedocs.io/en/latest/",
+   "canonical_host": "ebp-sphinx-exercise.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2020-10-08",
+   "modified": "2025-01-21",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "AakashGfude",
+    "agoose77",
+    "choldgraf",
+    "cjsewell",
+    "ebp-bot",
+    "mmcky",
+    "najuzilu"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/ebp-sphinx-exercise/"
+  },
+  {
+   "slug": "eslint-plugin",
+   "name": "eslint-plugin",
+   "why": "repo:jupyterlab/eslint-plugin",
+   "repo": "https://github.com/jupyterlab/eslint-plugin.git",
+   "docs_url": "https://eslint-plugin.readthedocs.io/en/latest/",
+   "canonical_host": "eslint-plugin.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2026-03-09",
+   "modified": "2026-03-26",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "Darshan808",
+    "krassowski"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/eslint-plugin/"
   },
   {
    "slug": "executablebookproject",
@@ -112,6 +203,49 @@
    "rtd_home": "https://app.readthedocs.org/projects/executive-council-team-compass/"
   },
   {
+   "slug": "github-activity",
+   "name": "github-activity",
+   "why": "repo:executablebooks/github-activity",
+   "repo": "https://github.com/executablebooks/github-activity.git",
+   "docs_url": "https://github-activity.readthedocs.io/en/latest/",
+   "canonical_host": "github-activity.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2020-04-25",
+   "modified": "2025-12-26",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "choldgraf",
+    "consideRatio"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/github-activity/"
+  },
+  {
+   "slug": "hatch-jupyter-builder",
+   "name": "hatch-jupyter-builder",
+   "why": "repo:jupyterlab/hatch-jupyter-builder",
+   "repo": "https://github.com/jupyterlab/hatch-jupyter-builder",
+   "docs_url": "https://hatch-jupyter-builder.readthedocs.io/en/latest/",
+   "canonical_host": "hatch-jupyter-builder.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-07-04",
+   "modified": "2022-07-04",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "blink1073"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/hatch-jupyter-builder/"
+  },
+  {
    "slug": "ipykernel",
    "name": "ipykernel",
    "why": "repo:ipython/ipykernel",
@@ -136,6 +270,49 @@
     "takluyver"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/ipykernel/"
+  },
+  {
+   "slug": "ipymidicontrols",
+   "name": "ipymidicontrols",
+   "why": "repo:jupyter-widgets/midicontrols",
+   "repo": "https://github.com/jupyter-widgets/midicontrols.git",
+   "docs_url": "https://ipymidicontrols.readthedocs.io/en/latest/",
+   "canonical_host": "ipymidicontrols.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2019-07-11",
+   "modified": "2026-11-28",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "jasongrout"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/ipymidicontrols/"
+  },
+  {
+   "slug": "ipynb",
+   "name": "ipynb",
+   "why": "repo:ipython/ipynb",
+   "repo": "https://github.com/ipython/ipynb.git",
+   "docs_url": "https://ipynb.readthedocs.io/en/stable/",
+   "canonical_host": "ipynb.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2016-11-06",
+   "modified": "2026-06-17",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "carreau",
+    "yuvipanda"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/ipynb/"
   },
   {
    "slug": "ipython",
@@ -233,6 +410,32 @@
    "rtd_home": "https://app.readthedocs.org/projects/jupyter/"
   },
   {
+   "slug": "jupyter-accessibility",
+   "name": "jupyter_accessibility",
+   "why": "repo:jupyter/accessibility",
+   "repo": "https://github.com/jupyter/accessibility.git",
+   "docs_url": "https://jupyter-accessibility.readthedocs.io/en/latest/",
+   "canonical_host": "jupyter-accessibility.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2021-05-21",
+   "modified": "2022-08-10",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "blink1073",
+    "choldgraf",
+    "jupyterautomation",
+    "tonyfast",
+    "trallard",
+    "willingc"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-accessibility/"
+  },
+  {
    "slug": "jupyter-ai",
    "name": "Jupyter AI",
    "why": "repo:jupyterlab/jupyter-ai",
@@ -258,6 +461,50 @@
     "zsailer"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/jupyter-ai/"
+  },
+  {
+   "slug": "jupyter-ai-lite",
+   "name": "jupyter-ai-lite",
+   "why": "repo:jupyterlab/jupyter-ai-lite",
+   "repo": "https://github.com/jupyterlab/jupyter-ai-lite.git",
+   "docs_url": "https://jupyter-ai-lite.readthedocs.io/en/latest/",
+   "canonical_host": "jupyter-ai-lite.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2026-10-20",
+   "modified": "2026-10-20",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "brichet",
+    "jtpio"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-ai-lite/"
+  },
+  {
+   "slug": "jupyter-alabaster-theme",
+   "name": "Jupyter Alabaster Theme",
+   "why": "repo:jupyter/jupyter-alabaster-theme",
+   "repo": "https://github.com/jupyter/jupyter-alabaster-theme.git",
+   "docs_url": "https://jupyter-alabaster-theme.readthedocs.io/en/latest/",
+   "canonical_host": "jupyter-alabaster-theme.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2017-04-27",
+   "modified": "2025-01-21",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "ellisonbg",
+    "willingc"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-alabaster-theme/"
   },
   {
    "slug": "jupyter-book",
@@ -310,6 +557,28 @@
    "rtd_home": "https://app.readthedocs.org/projects/jupyter-cache/"
   },
   {
+   "slug": "jupyter-chat",
+   "name": "Jupyter Chat",
+   "why": "repo:jupyterlab/jupyter-chat",
+   "repo": "https://github.com/jupyterlab/jupyter-chat",
+   "docs_url": "https://jupyter-chat.readthedocs.io/en/latest/",
+   "canonical_host": "jupyter-chat.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2024-08-14",
+   "modified": "2024-08-14",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "brichet",
+    "jtpio"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-chat/"
+  },
+  {
    "slug": "jupyter-client",
    "name": "jupyter_client",
    "why": "repo:jupyter/jupyter_client",
@@ -338,6 +607,29 @@
     "willingc"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/jupyter-client/"
+  },
+  {
+   "slug": "jupyter-community-committee",
+   "name": "jupyter-community-committee",
+   "why": "repo:jupyter/community-committee",
+   "repo": "https://github.com/jupyter/community-committee.git",
+   "docs_url": "https://jupyter-community-committee.readthedocs.io/en/latest/",
+   "canonical_host": "jupyter-community-committee.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2025-12-10",
+   "modified": "2026-11-28",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "RRosio",
+    "jasongrout",
+    "mfisher87"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-community-committee/"
   },
   {
    "slug": "jupyter-console",
@@ -3125,48 +3417,44 @@
   "xframe": "pre-filter: docs link quantstack/xframe, rtfd/sphinx_rtd_theme, xtensor-stack/xtensor",
   "xplot": "pre-filter: docs link bloomberg/bqplot, quantstack/xplot, rtfd/sphinx_rtd_theme",
   "xsimd": "pre-filter: docs link numscale/boost.simd, readthedocs/sphinx_rtd_theme",
-  "xtensor": "pre-filter: docs link readthedocs/sphinx_rtd_theme, xtensor-stack/xtensor-python"
+  "xtensor": "pre-filter: docs link readthedocs/sphinx_rtd_theme, xtensor-stack/xtensor-python",
+  "xtensor-blas": "pre-filter: docs link michael-lehn/flens, readthedocs/sphinx_rtd_theme",
+  "xtensor-io": "pre-filter: docs link quantstack/xtensor, quantstack/xtensor-io, readthedocs/sphinx_rtd_theme",
+  "xtensor-julia": "pre-filter: docs link juliainterop/cxxwrap.jl, readthedocs/sphinx_rtd_theme, xtensor-stack/xtensor-julia",
+  "xtensor-python": "pre-filter: docs link pybind/pybind11, readthedocs/sphinx_rtd_theme, xtensor-stack/xtensor",
+  "xtensor-r": "pre-filter: docs link readthedocs/sphinx_rtd_theme, xtensor-stack/xtensor",
+  "xtensor-zarr": "pre-filter: docs link quantstack/xtensor, readthedocs/sphinx_rtd_theme, xtensor-stack/xtensor-zarr",
+  "xtl": "pre-filter: docs link readthedocs/sphinx_rtd_theme",
+  "yarn-api-client-python": "pre-filter: docs link rtfd/sphinx_rtd_theme, toidi/hadoop-yarn-api-python-client",
+  "yerkes": "pre-filter: docs link bitprophet/alabaster",
+  "12rambau-pypackage": "https://github.com/12rambau/pypackage.git",
+  "aep": "https://github.com/aiidateam/AEP.git",
+  "aiida": "https://github.com/aiidateam/aiida.git",
+  "aiida-qe-demo": "https://github.com/aiidateam/aiida-qe-demo.git",
+  "aiida-restapi": "https://github.com/aiidateam/aiida-restapi.git",
+  "awkward-array": "https://github.com/scikit-hep/awkward-1.0.git",
+  "boa-build": "https://github.com/mamba-org/boa",
+  "cbcflow": "http://bitbucket.org/simula_cbc/cbcflow.git",
+  "cpython-previews": "https://github.com/python/cpython.git",
+  "dask": "https://github.com/dask/dask",
+  "drivers-atlas-testing": "https://github.com/mongodb-labs/drivers-atlas-testing.git",
+  "enterprise-gateway": "https://github.com/akchinSTC/enterprise_gateway",
+  "euroscipy-2022-jupyterlite-emscripten-forge": "https://github.com/jtpio/euroscipy-2022-jupyterlite-emscripten-forge.git",
+  "extension-helpers": "https://github.com/astropy/extension-helpers.git",
+  "geo-mybinder-deploy": "https://github.com/GeorgianaElena/mybinder.org-deploy.git",
+  "georgiana-jh-docs": "https://github.com/GeorgianaElena/jupyterhub.git",
+  "git2cpp": "https://github.com/QuantStack/git2cpp.git",
+  "glue-jupyter": "https://github.com/glue-viz/glue-jupyter.git",
+  "glue-jupyterlab": "https://github.com/QuantStack/glue-jupyterlab",
+  "gpseer": "https://github.com/harmslab/gpseer",
+  "ipydrawio": "https://github.com/deathbeds/ipydrawio",
+  "ipylab": "https://github.com/jtpio/ipylab.git",
+  "ipyopenlayers": "https://github.com/geojupyter/ipyopenlayers.git",
+  "ipython-minrk": "https://github.com/minrk/ipython.git",
+  "jupikchr": "https://github.com/deathbeds/jupikchr",
+  "jupyak": "https://github.com/deathbeds/jupyak.git"
  },
  "pending_slugs": [
-  "12rambau-pypackage",
-  "aep",
-  "aiida",
-  "aiida-qe-demo",
-  "aiida-restapi",
-  "awkward-array",
-  "boa-build",
-  "cbcflow",
-  "chartpress",
-  "cpython-previews",
-  "dask",
-  "drivers-atlas-testing",
-  "ebp-sphinx-examples",
-  "ebp-sphinx-exercise",
-  "enterprise-gateway",
-  "eslint-plugin",
-  "euroscipy-2022-jupyterlite-emscripten-forge",
-  "extension-helpers",
-  "geo-mybinder-deploy",
-  "georgiana-jh-docs",
-  "git2cpp",
-  "github-activity",
-  "glue-jupyter",
-  "glue-jupyterlab",
-  "gpseer",
-  "hatch-jupyter-builder",
-  "ipydrawio",
-  "ipylab",
-  "ipymidicontrols",
-  "ipynb",
-  "ipyopenlayers",
-  "ipython-minrk",
-  "jupikchr",
-  "jupyak",
-  "jupyter-accessibility",
-  "jupyter-ai-lite",
-  "jupyter-alabaster-theme",
-  "jupyter-chat",
-  "jupyter-community-committee",
   "jupyter-drive",
   "jupyter-enhancement-proposals",
   "jupyter-es",
@@ -3290,16 +3578,7 @@
   "xhale",
   "xleaflet",
   "xproperty",
-  "xtensor-blas",
-  "xtensor-io",
-  "xtensor-julia",
-  "xtensor-python",
-  "xtensor-r",
-  "xtensor-zarr",
-  "xtl",
   "xwidgets",
-  "yarn-api-client-python",
-  "yerkes",
   "zero-to-jupyterhub-k8s"
  ]
 }
