@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-21",
- "pending_requests": 143,
+ "pending_requests": 127,
  "projects": [
   {
    "slug": "binderhub",
@@ -837,6 +837,48 @@
    "rtd_home": "https://app.readthedocs.org/projects/jupyter-docker-stacks-zh/"
   },
   {
+   "slug": "jupyter-drive",
+   "name": "jupyter-drive",
+   "why": "repo:jupyter/jupyter-drive",
+   "repo": "https://github.com/jupyter/jupyter-drive.git",
+   "docs_url": "https://jupyter-drive.readthedocs.io/en/latest/",
+   "canonical_host": "jupyter-drive.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2015-12-11",
+   "modified": "2022-07-11",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "carreau"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-drive/"
+  },
+  {
+   "slug": "jupyter-enhancement-proposals",
+   "name": "jupyter-enhancement-proposals",
+   "why": "repo:jupyter/enhancement-proposals",
+   "repo": "https://github.com/jupyter/enhancement-proposals.git",
+   "docs_url": "https://jupyter-enhancement-proposals.readthedocs.io/en/latest/",
+   "canonical_host": "jupyter-enhancement-proposals.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2021-11-25",
+   "modified": "2026-07-17",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "choldgraf"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-enhancement-proposals/"
+  },
+  {
    "slug": "jupyter-enterprise-gateway",
    "name": "jupyter_enterprise_gateway",
    "why": "repo:jupyter-server/enterprise_gateway",
@@ -865,6 +907,34 @@
    "rtd_home": "https://app.readthedocs.org/projects/jupyter-enterprise-gateway/"
   },
   {
+   "slug": "jupyter-es",
+   "name": "jupyter-es",
+   "why": "repo:jupyter/jupyter",
+   "repo": "https://github.com/jupyter/jupyter",
+   "docs_url": "https://docs.jupyter.org/es/latest/",
+   "canonical_host": "docs.jupyter.org",
+   "custom_domains_seen": [],
+   "translation_of": "jupyter",
+   "subproject_of": null,
+   "language": "es",
+   "created": "2019-08-11",
+   "modified": "2019-08-11",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "carreau",
+    "choldgraf",
+    "ellisonbg",
+    "jdfreder",
+    "minrk",
+    "parente",
+    "takluyver",
+    "willingc"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-es/"
+  },
+  {
    "slug": "jupyter-events",
    "name": "Jupyter Events",
    "why": "repo:jupyter/jupyter_events",
@@ -889,6 +959,27 @@
     "zsailer"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/jupyter-events/"
+  },
+  {
+   "slug": "jupyter-foundations-and-standards",
+   "name": "jupyter-foundations-and-standards",
+   "why": "repo:jupyter/foundations-and-standards-team-compass",
+   "repo": "https://github.com/jupyter/foundations-and-standards-team-compass",
+   "docs_url": "https://jupyter-foundations-and-standards.readthedocs.io/en/latest/",
+   "canonical_host": "jupyter-foundations-and-standards.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2023-12-06",
+   "modified": "2023-12-06",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "ivanov"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-foundations-and-standards/"
   },
   {
    "slug": "jupyter-kernel-gateway",
@@ -950,6 +1041,58 @@
    "rtd_home": "https://app.readthedocs.org/projects/jupyter-notebook/"
   },
   {
+   "slug": "jupyter-notebook-team-compass",
+   "name": "Jupyter Notebook Team Compass",
+   "why": "repo:jupyter/notebook-team-compass",
+   "repo": "https://github.com/jupyter/notebook-team-compass",
+   "docs_url": "https://jupyter-notebook-team-compass.readthedocs.io/en/latest/",
+   "canonical_host": "jupyter-notebook-team-compass.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-01-20",
+   "modified": "2022-01-20",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "SylvainCorlay",
+    "darian",
+    "jtpio",
+    "tonyfast",
+    "zsailer"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-notebook-team-compass/"
+  },
+  {
+   "slug": "jupyter-pt-br",
+   "name": "jupyter-pt-br",
+   "why": "repo:jupyter/jupyter",
+   "repo": "https://github.com/jupyter/jupyter",
+   "docs_url": "https://docs.jupyter.org/pt-br/latest/",
+   "canonical_host": "docs.jupyter.org",
+   "custom_domains_seen": [],
+   "translation_of": "jupyter",
+   "subproject_of": null,
+   "language": "pt-br",
+   "created": "2019-11-02",
+   "modified": "2019-11-02",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "carreau",
+    "choldgraf",
+    "ellisonbg",
+    "minrk",
+    "parente",
+    "takluyver",
+    "willingc"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-pt-br/"
+  },
+  {
    "slug": "jupyter-releaser",
    "name": "Jupyter Releaser",
    "why": "repo:jupyter-server/jupyter_releaser",
@@ -975,6 +1118,27 @@
     "zsailer"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/jupyter-releaser/"
+  },
+  {
+   "slug": "jupyter-ru-ru",
+   "name": "jupyter-ru",
+   "why": "repo:jupyter/jupyter",
+   "repo": "https://github.com/jupyter/jupyter",
+   "docs_url": "https://docs.jupyter.org/ru/latest/",
+   "canonical_host": "docs.jupyter.org",
+   "custom_domains_seen": [],
+   "translation_of": "jupyter",
+   "subproject_of": null,
+   "language": "ru",
+   "created": "2020-07-06",
+   "modified": "2020-07-06",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "parente"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-ru-ru/"
   },
   {
    "slug": "jupyter-scheduler",
@@ -1079,6 +1243,38 @@
    "rtd_home": "https://app.readthedocs.org/projects/jupyter-server-proxy/"
   },
   {
+   "slug": "jupyter-server-team-compass",
+   "name": "Jupyter Server Team Compass",
+   "why": "repo:jupyter-server/team-compass",
+   "repo": "https://github.com/jupyter-server/team-compass",
+   "docs_url": "https://jupyter-server-team-compass.readthedocs.io/en/latest/",
+   "canonical_host": "jupyter-server-team-compass.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-01-13",
+   "modified": "2022-01-13",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "JXu",
+    "SylvainCorlay",
+    "blink1073",
+    "darian",
+    "davidbrochart",
+    "echarles",
+    "jtpio",
+    "jupyterautomation",
+    "kevin-bates",
+    "lresende",
+    "vidartf",
+    "zsailer"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-server-team-compass/"
+  },
+  {
    "slug": "jupyter-server-terminals",
    "name": "Jupyter Server Terminals",
    "why": "repo:jupyter-server/jupyter_server_terminals",
@@ -1101,6 +1297,31 @@
     "jupyterautomation"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/jupyter-server-terminals/"
+  },
+  {
+   "slug": "jupyter-software-steering-council-team-compass",
+   "name": "Jupyter Software Steering Council Team Compass",
+   "why": "repo:jupyter/software-steering-council-team-compass",
+   "repo": "https://github.com/jupyter/software-steering-council-team-compass",
+   "docs_url": "https://jupyter-software-steering-council-team-compass.readthedocs.io/en/latest/",
+   "canonical_host": "jupyter-software-steering-council-team-compass.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2023-10-16",
+   "modified": "2023-10-16",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "ibdafna",
+    "jmabille",
+    "jupyterautomation",
+    "minrk",
+    "zsailer"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-software-steering-council-team-compass/"
   },
   {
    "slug": "jupyter-sphinx",
@@ -1128,6 +1349,27 @@
     "jupyterautomation"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/jupyter-sphinx/"
+  },
+  {
+   "slug": "jupyter-sphinx-theme",
+   "name": "jupyter-sphinx-theme",
+   "why": "repo:jupyter/jupyter-sphinx-theme",
+   "repo": "https://github.com/jupyter/jupyter-sphinx-theme.git",
+   "docs_url": "https://jupyter-sphinx-theme.readthedocs.io/en/latest/",
+   "canonical_host": "jupyter-sphinx-theme.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2016-05-24",
+   "modified": "2025-01-21",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "willingc"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyter-sphinx-theme/"
   },
   {
    "slug": "jupyter-telemetry",
@@ -1177,6 +1419,30 @@
     "hbcarlos"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/jupyter-ydoc/"
+  },
+  {
+   "slug": "jupytercon2025-developingextensions",
+   "name": "jupytercon2025-developingextensions",
+   "why": "repo:jupytercon/jupytercon2025-developingextensions",
+   "repo": "https://github.com/jupytercon/jupytercon2025-developingextensions.git",
+   "docs_url": "https://jupytercon2025-developingextensions.readthedocs.io/",
+   "canonical_host": "jupytercon2025-developingextensions.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2025-09-18",
+   "modified": "2026-12-08",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "RRosio",
+    "jasongrout",
+    "ktaletsk",
+    "mfisher87"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupytercon2025-developingextensions/"
   },
   {
    "slug": "jupyterhub",
@@ -1267,6 +1533,55 @@
    "rtd_home": "https://app.readthedocs.org/projects/jupyterhub-dockerspawner/"
   },
   {
+   "slug": "jupyterhub-grafana",
+   "name": "jupyterhub-grafana",
+   "why": "repo:jupyterhub/grafana-dashboards",
+   "repo": "https://github.com/jupyterhub/grafana-dashboards.git",
+   "docs_url": "https://jupyterhub-grafana.readthedocs.io/en/latest/",
+   "canonical_host": "jupyterhub-grafana.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2023-06-20",
+   "modified": "2023-06-20",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "GeorgianaElena",
+    "consideRatio",
+    "jupyterautomation",
+    "manics",
+    "minrk",
+    "yuvipanda"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterhub-grafana/"
+  },
+  {
+   "slug": "jupyterhub-kerberosauthenticator",
+   "name": "jupyterhub-kerberosauthenticator",
+   "why": "repo:jupyterhub/kerberosauthenticator",
+   "repo": "https://github.com/jupyterhub/kerberosauthenticator.git",
+   "docs_url": "https://jupyterhub-kerberosauthenticator.readthedocs.io/en/latest/",
+   "canonical_host": "jupyterhub-kerberosauthenticator.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2019-07-16",
+   "modified": "2026-04-16",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "choldgraf",
+    "jcrist",
+    "willingc"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterhub-kerberosauthenticator/"
+  },
+  {
    "slug": "jupyterhub-kubespawner",
    "name": "JupyterHub KubeSpawner",
    "why": "repo:jupyterhub/kubespawner",
@@ -1298,6 +1613,77 @@
    "rtd_home": "https://app.readthedocs.org/projects/jupyterhub-kubespawner/"
   },
   {
+   "slug": "jupyterhub-on-hadoop",
+   "name": "jupyterhub-on-hadoop",
+   "why": "repo:jupyterhub/jupyterhub-on-hadoop",
+   "repo": "https://github.com/jupyterhub/jupyterhub-on-hadoop.git",
+   "docs_url": "https://jupyterhub-on-hadoop.readthedocs.io/en/latest/",
+   "canonical_host": "jupyterhub-on-hadoop.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2019-07-16",
+   "modified": "2025-01-21",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "choldgraf",
+    "jcrist",
+    "willingc"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterhub-on-hadoop/"
+  },
+  {
+   "slug": "jupyterhub-python-repo-template",
+   "name": "jupyterhub-python-repo-template",
+   "why": "repo:jupyterhub/jupyterhub-python-repo-template",
+   "repo": "https://github.com/jupyterhub/jupyterhub-python-repo-template",
+   "docs_url": "https://jupyterhub-python-repo-template.readthedocs.io/en/latest/",
+   "canonical_host": "jupyterhub-python-repo-template.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-12-12",
+   "modified": "2023-01-10",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "GeorgianaElena",
+    "choldgraf",
+    "consideRatio",
+    "jupyterautomation",
+    "manics",
+    "minrk"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterhub-python-repo-template/"
+  },
+  {
+   "slug": "jupyterhub-sphinx-theme",
+   "name": "JupyterHub Sphinx Theme",
+   "why": "repo:jupyterhub/jupyterhub-sphinx-theme",
+   "repo": "https://github.com/jupyterhub/jupyterhub-sphinx-theme",
+   "docs_url": "https://jupyterhub-sphinx-theme.readthedocs.io/en/latest/",
+   "canonical_host": "jupyterhub-sphinx-theme.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-12-21",
+   "modified": "2023-01-31",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "choldgraf",
+    "consideRatio"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterhub-sphinx-theme/"
+  },
+  {
    "slug": "jupyterhub-team-compass",
    "name": "jupyterhub-team-compass",
    "why": "repo:jupyterhub/team-compass",
@@ -1327,6 +1713,27 @@
     "yuvipanda"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/jupyterhub-team-compass/"
+  },
+  {
+   "slug": "jupyterhub-the-hard-way",
+   "name": "jupyterhub-the-hard-way",
+   "why": "repo:jupyterhub/jupyterhub-the-hard-way",
+   "repo": "https://github.com/jupyterhub/jupyterhub-the-hard-way.git",
+   "docs_url": "https://jupyterhub-the-hard-way.readthedocs.io/",
+   "canonical_host": "jupyterhub-the-hard-way.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2025-12-02",
+   "modified": "2025-12-02",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "minrk"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterhub-the-hard-way/"
   },
   {
    "slug": "jupyterhub-traefik-proxy",
@@ -1405,6 +1812,28 @@
     "willingc"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/jupyterhub-yarnspawner/"
+  },
+  {
+   "slug": "jupyterhubgithubio",
+   "name": "jupyterhub.github.io",
+   "why": "repo:jupyterhub/jupyterhub.github.io",
+   "repo": "https://github.com/jupyterhub/jupyterhub.github.io.git",
+   "docs_url": "https://jupyterhubgithubio.readthedocs.io/",
+   "canonical_host": "jupyterhubgithubio.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2026-08-13",
+   "modified": "2026-08-19",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "choldgraf",
+    "manics"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterhubgithubio/"
   },
   {
    "slug": "jupyterlab",
@@ -1497,6 +1926,29 @@
    "rtd_home": "https://app.readthedocs.org/projects/jupyterlab-lsp/"
   },
   {
+   "slug": "jupyterlab-plugin-playground",
+   "name": "JupyterLab Plugin Playground",
+   "why": "repo:jupyterlab/plugin-playground",
+   "repo": "https://github.com/jupyterlab/plugin-playground.git",
+   "docs_url": "https://jupyterlab-plugin-playground.readthedocs.io/en/latest/",
+   "canonical_host": "jupyterlab-plugin-playground.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-08-05",
+   "modified": "2026-12-08",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "jasongrout",
+    "jtpio",
+    "krassowski"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterlab-plugin-playground/"
+  },
+  {
    "slug": "jupyterlab-realtime-collaboration",
    "name": "jupyter-collaboration",
    "why": "repo:jupyterlab/jupyter_collaboration",
@@ -1573,6 +2025,31 @@
    "rtd_home": "https://app.readthedocs.org/projects/jupyterlab-server/"
   },
   {
+   "slug": "jupyterlab-team-compass",
+   "name": "JupyterLab Team Compass",
+   "why": "repo:jupyterlab/frontends-team-compass",
+   "repo": "https://github.com/jupyterlab/frontends-team-compass.git",
+   "docs_url": "https://jupyterlab-team-compass.readthedocs.io/en/latest/",
+   "canonical_host": "jupyterlab-team-compass.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-07-05",
+   "modified": "2026-12-08",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "blink1073",
+    "darian",
+    "jasongrout",
+    "jtpio",
+    "jupyterautomation"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterlab-team-compass/"
+  },
+  {
    "slug": "jupyterlite",
    "name": "jupyterlite",
    "why": "repo:jupyterlite/jupyterlite",
@@ -1597,6 +2074,93 @@
     "martinRenou"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/jupyterlite/"
+  },
+  {
+   "slug": "jupyterlite-ai",
+   "name": "jupyter-ai-lite",
+   "why": "repo:jupyterlab/jupyter-ai-lite",
+   "repo": "https://github.com/jupyterlab/jupyter-ai-lite.git",
+   "docs_url": "https://jupyterlite-ai.readthedocs.io/en/latest/",
+   "canonical_host": "jupyterlite-ai.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2025-12-04",
+   "modified": "2026-11-24",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "brichet",
+    "jtpio"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterlite-ai/"
+  },
+  {
+   "slug": "jupyterlite-javascript-kernel",
+   "name": "jupyterlite-javascript-kernel",
+   "why": "repo:jupyterlite/javascript-kernel",
+   "repo": "https://github.com/jupyterlite/javascript-kernel.git",
+   "docs_url": "https://jupyterlite-javascript-kernel.readthedocs.io/en/latest/",
+   "canonical_host": "jupyterlite-javascript-kernel.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2025-12-03",
+   "modified": "2025-12-03",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "jtpio"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterlite-javascript-kernel/"
+  },
+  {
+   "slug": "jupyterlite-nelson",
+   "name": "JupyterLite Nelson",
+   "why": "repo:jupyterlite/xeus-nelson-kernel",
+   "repo": "https://github.com/jupyterlite/xeus-nelson-kernel",
+   "docs_url": "https://jupyterlite-nelson.readthedocs.io/en/latest/",
+   "canonical_host": "jupyterlite-nelson.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2023-01-25",
+   "modified": "2023-01-25",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "jmabille",
+    "martinRenou"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterlite-nelson/"
+  },
+  {
+   "slug": "jupyterlite-p5-kernel",
+   "name": "jupyterlite-p5-kernel",
+   "why": "repo:jupyterlite/p5-kernel",
+   "repo": "https://github.com/jupyterlite/p5-kernel.git",
+   "docs_url": "https://jupyterlite-p5-kernel.readthedocs.io/en/latest/",
+   "canonical_host": "jupyterlite-p5-kernel.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2023-01-20",
+   "modified": "2026-12-09",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "jasongrout",
+    "jtpio"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterlite-p5-kernel/"
   },
   {
    "slug": "jupyterlite-pyodide-kernel",
@@ -1650,6 +2214,51 @@
    "rtd_home": "https://app.readthedocs.org/projects/jupyterlite-sphinx/"
   },
   {
+   "slug": "jupyterlite-terminal",
+   "name": "jupyterlite-terminal",
+   "why": "repo:jupyterlite/terminal",
+   "repo": "https://github.com/jupyterlite/terminal.git",
+   "docs_url": "https://jupyterlite-terminal.readthedocs.io/en/latest/",
+   "canonical_host": "jupyterlite-terminal.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2025-09-25",
+   "modified": "2026-12-09",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "ianthomas23",
+    "jasongrout",
+    "jtpio"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterlite-terminal/"
+  },
+  {
+   "slug": "jupyterlite-xeus",
+   "name": "jupyterlite-xeus",
+   "why": "repo:jupyterlite/xeus",
+   "repo": "https://github.com/jupyterlite/xeus.git",
+   "docs_url": "https://jupyterlite-xeus.readthedocs.io/en/stable/",
+   "canonical_host": "jupyterlite-xeus.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2024-01-26",
+   "modified": "2025-10-16",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "jtpio",
+    "martinRenou"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/jupyterlite-xeus/"
+  },
+  {
    "slug": "jupytext",
    "name": "Jupytext",
    "why": "repo:mwouts/jupytext",
@@ -1672,6 +2281,51 @@
     "marc.wouts"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/jupytext/"
+  },
+  {
+   "slug": "kernels-team-compass",
+   "name": "Jupyter Kernels Team Compass",
+   "why": "repo:jupyter/kernels-team-compass",
+   "repo": "https://github.com/jupyter/kernels-team-compass",
+   "docs_url": "https://kernels-team-compass.readthedocs.io/en/latest/",
+   "canonical_host": "kernels-team-compass.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-05-25",
+   "modified": "2022-05-25",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "blink1073",
+    "carreau",
+    "darian",
+    "jupyterautomation"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/kernels-team-compass/"
+  },
+  {
+   "slug": "litegitpuller",
+   "name": "litegitpuller",
+   "why": "repo:jupyterlite/litegitpuller",
+   "repo": "https://github.com/jupyterlite/litegitpuller.git",
+   "docs_url": "https://litegitpuller.readthedocs.io/en/latest/",
+   "canonical_host": "litegitpuller.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2023-09-07",
+   "modified": "2023-09-11",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "brichet"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/litegitpuller/"
   },
   {
    "slug": "ltiauthenticator",
@@ -1754,6 +2408,27 @@
     "ebp-bot"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/markdown-it-py/"
+  },
+  {
+   "slug": "markup-test-cases",
+   "name": "markup_test_cases",
+   "why": "repo:executablebooks/markup_test_cases",
+   "repo": "https://github.com/ExecutableBookProject/markup_test_cases.git",
+   "docs_url": "https://markup-test-cases.readthedocs.io/en/latest/",
+   "canonical_host": "markup-test-cases.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2020-02-12",
+   "modified": "2020-06-23",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "choldgraf"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/markup-test-cases/"
   },
   {
    "slug": "mdit-py-plugins",
@@ -3452,59 +4127,30 @@
   "ipyopenlayers": "https://github.com/geojupyter/ipyopenlayers.git",
   "ipython-minrk": "https://github.com/minrk/ipython.git",
   "jupikchr": "https://github.com/deathbeds/jupikchr",
-  "jupyak": "https://github.com/deathbeds/jupyak.git"
+  "jupyak": "https://github.com/deathbeds/jupyak.git",
+  "jupyter-fsspec": "https://github.com/fsspec/jupyter-fsspec",
+  "jupyter-ros": "https://github.com/RoboStack/jupyter-ros",
+  "jupyter-tiler": "https://github.com/geojupyter/jupyter-tiler.git",
+  "jupyter-webmcp": "https://github.com/jtpio/jupyter-webmcp.git",
+  "jupyter-widget-hello": "https://github.com/vidartf/jupyter-widget-hello.git",
+  "jupytercad": "https://github.com/QuantStack/jupytercad",
+  "jupytergis": "https://github.com/geojupyter/jupytergis",
+  "jupyterhealth-client": "https://github.com/jupyterhealth/jupyterhealth-client.git",
+  "jupyterhealth-software": "https://github.com/jupyterhealth/software-documentation.git",
+  "jupyterhub-configurator": "https://github.com/yuvipanda/jupyterhub-configurator.git",
+  "jupyterhub-fancy-profiles": "https://github.com/2i2c-org/jupyterhub-fancy-profiles.git",
+  "jupyterhub-minrk": "https://github.com/minrk/jupyterhub.git",
+  "jupyterlab-code-formatter": "https://github.com/jupyterlab-contrib/jupyterlab_code_formatter",
+  "jupyterlab-filesystem-access": "https://github.com/jupyterlab-contrib/jupyterlab-filesystem-access",
+  "jupyterlab-hybrid-kernels": "https://github.com/jupyterlab-contrib/jupyterlab-hybrid-kernels.git",
+  "jupyterlab-markup": "https://github.com/agoose77/jupyterlab-markup",
+  "jupyterlab-open-url-param": "https://github.com/jupyterlab-contrib/jupyterlab-open-url-parameter",
+  "jupyterlab-pytutor": "https://github.com/jupyterlab-contrib/jupyterlab-pytutor",
+  "jupyterlab-tabular-data-editor": "https://github.com/jupytercalpoly/jupyterlab-tabular-data-editor",
+  "jupyterlite-pyodide-lock": "https://github.com/deathbeds/jupyterlite-pyodide-lock",
+  "learning-with-jupyterhub": "https://github.com/willingc/learning_with_jupyterhub.git"
  },
  "pending_slugs": [
-  "jupyter-drive",
-  "jupyter-enhancement-proposals",
-  "jupyter-es",
-  "jupyter-foundations-and-standards",
-  "jupyter-fsspec",
-  "jupyter-notebook-team-compass",
-  "jupyter-pt-br",
-  "jupyter-ros",
-  "jupyter-ru-ru",
-  "jupyter-server-team-compass",
-  "jupyter-software-steering-council-team-compass",
-  "jupyter-sphinx-theme",
-  "jupyter-tiler",
-  "jupyter-webmcp",
-  "jupyter-widget-hello",
-  "jupytercad",
-  "jupytercon2025-developingextensions",
-  "jupytergis",
-  "jupyterhealth-client",
-  "jupyterhealth-software",
-  "jupyterhub-configurator",
-  "jupyterhub-fancy-profiles",
-  "jupyterhub-grafana",
-  "jupyterhub-kerberosauthenticator",
-  "jupyterhub-minrk",
-  "jupyterhub-on-hadoop",
-  "jupyterhub-python-repo-template",
-  "jupyterhub-sphinx-theme",
-  "jupyterhub-the-hard-way",
-  "jupyterhubgithubio",
-  "jupyterlab-code-formatter",
-  "jupyterlab-filesystem-access",
-  "jupyterlab-hybrid-kernels",
-  "jupyterlab-markup",
-  "jupyterlab-open-url-param",
-  "jupyterlab-plugin-playground",
-  "jupyterlab-pytutor",
-  "jupyterlab-tabular-data-editor",
-  "jupyterlab-team-compass",
-  "jupyterlite-ai",
-  "jupyterlite-javascript-kernel",
-  "jupyterlite-nelson",
-  "jupyterlite-p5-kernel",
-  "jupyterlite-pyodide-lock",
-  "jupyterlite-terminal",
-  "jupyterlite-xeus",
-  "kernels-team-compass",
-  "learning-with-jupyterhub",
-  "litegitpuller",
-  "markup-test-cases",
   "minimalist-jupyterhub",
   "minrk-ipykernel",
   "minrk-ipywidgets",
