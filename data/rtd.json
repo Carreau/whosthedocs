@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21",
- "pending_requests": 88,
+ "generated": "2026-12-22",
+ "pending_requests": 141,
  "projects": [
   {
    "slug": "binderhub",
@@ -3399,6 +3399,28 @@
    "rtd_home": "https://app.readthedocs.org/projects/terminado/"
   },
   {
+   "slug": "testpath",
+   "name": "testpath",
+   "why": "repo:jupyter/testpath",
+   "repo": "https://github.com/jupyter/testpath",
+   "docs_url": "https://testpath.readthedocs.io/en/latest/",
+   "canonical_host": "testpath.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2015-02-02",
+   "modified": "2021-05-17",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "carreau",
+    "takluyver"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/testpath/"
+  },
+  {
    "slug": "the-littlest-jupyterhub",
    "name": "the-littlest-jupyterhub",
    "why": "repo:jupyterhub/the-littlest-jupyterhub",
@@ -3513,6 +3535,73 @@
    "rtd_home": "https://app.readthedocs.org/projects/traittypes/"
   },
   {
+   "slug": "try-jupyter",
+   "name": "Try Jupyter",
+   "why": "repo:jupyter/try-jupyter",
+   "repo": "https://github.com/jupyter/try-jupyter.git",
+   "docs_url": "https://try-jupyter.readthedocs.io/en/latest/",
+   "canonical_host": "try-jupyter.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-03-03",
+   "modified": "2026-12-08",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "bollwyvl",
+    "choldgraf",
+    "jasongrout",
+    "jtpio"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/try-jupyter/"
+  },
+  {
+   "slug": "ui-profiler",
+   "name": "ui-profiler",
+   "why": "repo:jupyterlab/ui-profiler",
+   "repo": "https://github.com/jupyterlab/ui-profiler.git",
+   "docs_url": "https://ui-profiler.readthedocs.io/en/latest/",
+   "canonical_host": "ui-profiler.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-12-18",
+   "modified": "2022-12-18",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "krassowski"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/ui-profiler/"
+  },
+  {
+   "slug": "voici",
+   "name": "Voici",
+   "why": "repo:voila-dashboards/voici",
+   "repo": "https://github.com/voila-dashboards/voici",
+   "docs_url": "https://voici.readthedocs.io/en/latest/",
+   "canonical_host": "voici.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2023-03-09",
+   "modified": "2023-03-09",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "jtpio",
+    "martinRenou"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/voici/"
+  },
+  {
    "slug": "voila",
    "name": "voila",
    "why": "repo:voila-dashboards/voila",
@@ -3612,6 +3701,50 @@
    "rtd_home": "https://app.readthedocs.org/projects/xeus-cling/"
   },
   {
+   "slug": "xeus-lua",
+   "name": "xeus-lua",
+   "why": "repo:jupyter-xeus/xeus-lua",
+   "repo": "https://github.com/jupyter-xeus/xeus-lua",
+   "docs_url": "https://xeus-lua.readthedocs.io/en/latest/",
+   "canonical_host": "xeus-lua.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2021-09-07",
+   "modified": "2023-11-21",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "DerThorsten",
+    "jmabille"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/xeus-lua/"
+  },
+  {
+   "slug": "xeus-octave",
+   "name": "xeus-octave",
+   "why": "repo:jupyter-xeus/xeus-octave",
+   "repo": "https://github.com/jupyter-xeus/xeus-octave",
+   "docs_url": "https://xeus-octave.readthedocs.io/en/latest/",
+   "canonical_host": "xeus-octave.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-10-03",
+   "modified": "2022-10-13",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "AntoinePrv",
+    "jmabille"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/xeus-octave/"
+  },
+  {
    "slug": "xeus-python",
    "name": "xeus-python",
    "why": "repo:jupyter-xeus/xeus-python",
@@ -3634,6 +3767,72 @@
     "martinRenou"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/xeus-python/"
+  },
+  {
+   "slug": "xeus-python-kernel",
+   "name": "xeus-python-kernel",
+   "why": "repo:jupyterlite/xeus-python-kernel",
+   "repo": "https://github.com/jupyterlite/xeus-python-kernel",
+   "docs_url": "https://xeus-python-kernel.readthedocs.io/en/latest/",
+   "canonical_host": "xeus-python-kernel.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2022-05-11",
+   "modified": "2022-05-11",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "jtpio",
+    "martinRenou"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/xeus-python-kernel/"
+  },
+  {
+   "slug": "xeus-r",
+   "name": "xeus-r",
+   "why": "repo:jupyter-xeus/xeus-r",
+   "repo": "https://github.com/jupyter-xeus/xeus-r",
+   "docs_url": "https://xeus-r.readthedocs.io/en/latest/",
+   "canonical_host": "xeus-r.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2024-07-10",
+   "modified": "2026-12-05",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "SylvainCorlay",
+    "jmabille"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/xeus-r/"
+  },
+  {
+   "slug": "xeus-sql",
+   "name": "xeus-sql",
+   "why": "repo:jupyter-xeus/xeus-sql",
+   "repo": "https://github.com/jupyter-xeus/xeus-sql",
+   "docs_url": "https://xeus-sql.readthedocs.io/en/latest/",
+   "canonical_host": "xeus-sql.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2020-12-23",
+   "modified": "2023-11-21",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "jmabille",
+    "marimeireles"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/xeus-sql/"
   },
   {
    "slug": "xeus-sqlite",
@@ -3680,6 +3879,98 @@
     "jmabille"
    ],
    "rtd_home": "https://app.readthedocs.org/projects/xeus-zmq/"
+  },
+  {
+   "slug": "xhale",
+   "name": "xhale",
+   "why": "repo:jupyter-xeus/xhale",
+   "repo": "https://github.com/jupyter-xeus/xhale.git",
+   "docs_url": "https://xhale.readthedocs.io/en/latest/",
+   "canonical_host": "xhale.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2018-04-22",
+   "modified": "2020-01-10",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "SylvainCorlay",
+    "gouarin",
+    "jmabille",
+    "martinRenou"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/xhale/"
+  },
+  {
+   "slug": "xleaflet",
+   "name": "xleaflet",
+   "why": "repo:jupyter-xeus/xleaflet",
+   "repo": "https://github.com/jupyter-xeus/xleaflet.git",
+   "docs_url": "https://xleaflet.readthedocs.io/en/latest/",
+   "canonical_host": "xleaflet.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2018-04-20",
+   "modified": "2026-03-06",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "SylvainCorlay",
+    "jmabille",
+    "martinRenou"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/xleaflet/"
+  },
+  {
+   "slug": "xproperty",
+   "name": "xproperty",
+   "why": "repo:jupyter-xeus/xproperty",
+   "repo": "https://github.com/jupyter-xeus/xproperty",
+   "docs_url": "https://xproperty.readthedocs.io/en/latest/",
+   "canonical_host": "xproperty.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2017-01-14",
+   "modified": "2020-01-10",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "SylvainCorlay",
+    "jmabille"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/xproperty/"
+  },
+  {
+   "slug": "xwidgets",
+   "name": "xwidgets",
+   "why": "repo:jupyter-xeus/xwidgets",
+   "repo": "https://github.com/jupyter-xeus/xwidgets",
+   "docs_url": "https://xwidgets.readthedocs.io/en/latest/",
+   "canonical_host": "xwidgets.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2018-04-20",
+   "modified": "2026-01-15",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "SylvainCorlay",
+    "jmabille",
+    "martinRenou"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/xwidgets/"
   },
   {
    "slug": "zero-to-jupyterhub",
@@ -4409,33 +4700,92 @@
   "test-nbconvertreturns": "https://github.com/willingc/nbconvert",
   "test-notebook": "https://github.com/willingc/notebook.git",
   "test-qtconsole-cw": "https://github.com/willingc/qtconsole.git",
-  "test-r2d": "https://github.com/willingc/repo2docker"
+  "test-r2d": "https://github.com/willingc/repo2docker",
+  "test-zerotojh": "https://github.com/willingc/zero-to-jupyterhub-k8s",
+  "testtrait": "https://github.com/willingc/traitlets.git",
+  "thenotebook": "https://github.com/jdfreder/try_git",
+  "traefik-proxy": "https://github.com/GeorgianaElena/traefik-proxy",
+  "traefik-proxy-fork": "https://github.com/GeorgianaElena/traefik-proxy",
+  "tre-conference": "https://github.com/tre-community/conference.git",
+  "uc-berkeley-jupyterhubs": "http://github.com/berkeley-dsep-infra/datahub",
+  "uktre": "https://github.com/uk-tre/website",
+  "uktre-glossary": "https://github.com/uk-tre/glossary.git",
+  "wish-list": "https://github.com/mathbunnyru/wish-list.git",
+  "xeus-quickjs": "https://github.com/jtpio/xeus-quickjs.git",
+  "zero-to-jupyterhub-k8s": "https://github.com/consideRatio/zero-to-jupyterhub-k8s.git",
+  "airflow-tutorial": "pre-filter: docs link bitprophet/alabaster, trallard/airflow-tutorial",
+  "aross-stations-db": "pre-filter: docs link nsidc/aross-stations-db, quarto-dev/quarto-cli",
+  "blackletters": "pre-filter: docs link bitprophet/alabaster, krassowski/jupyterlab-lsp",
+  "bokeh-a11y-audit": "pre-filter: docs link adobe/react-spectrum-charts, bokeh/bokeh, quansight-labs/bokeh-a11y-audit",
+  "continuous-dems": "pre-filter: docs link continuous-dems/continuous-dems.github.io",
+  "continuous-dems-community-compass": "pre-filter: docs link continuous-dems/community-compass",
+  "continuous-dems-workshop-coastal-coupling-2026": "pre-filter: docs link continuous-dems/workshop-coastal-coupling-2026",
+  "continuous-dems-workshop-gebco-2026": "pre-filter: docs link continuous-dems/workshop-gebco-2026"
  },
  "pending_slugs": [
-  "test-zerotojh",
-  "testpath",
-  "testtrait",
-  "thenotebook",
-  "traefik-proxy",
-  "traefik-proxy-fork",
-  "tre-conference",
-  "try-jupyter",
-  "uc-berkeley-jupyterhubs",
-  "ui-profiler",
-  "uktre",
-  "uktre-glossary",
-  "voici",
-  "wish-list",
-  "xeus-lua",
-  "xeus-octave",
-  "xeus-python-kernel",
-  "xeus-quickjs",
-  "xeus-r",
-  "xeus-sql",
-  "xhale",
-  "xleaflet",
-  "xproperty",
-  "xwidgets",
-  "zero-to-jupyterhub-k8s"
+  "autodoc-directory-structure",
+  "contourpy",
+  "cpp-cookiecutter",
+  "cpptools",
+  "deathbedsgithubio",
+  "dse-informal-blog",
+  "dse-tech-team-compass",
+  "earthaccess",
+  "fetchez",
+  "geojupyter",
+  "geojupyter-events",
+  "geojupyter-initiatives",
+  "geojupyter-team-compass",
+  "geojupyter-workshop-csdms2025",
+  "geojupyter-workshop-open-source-geospatial",
+  "gh-issue-validator",
+  "gists",
+  "gouarin-demo",
+  "gpy",
+  "hpc-math-samurai",
+  "httpsgithubcomderthorstendummy",
+  "ipycytoscape",
+  "ivert",
+  "jupyter-geoagent",
+  "jupyter-xarray-tiler",
+  "jupyterlab-acp",
+  "layer-viewer",
+  "marimeireles-demo",
+  "marl-minigrid",
+  "maxtext",
+  "memestra",
+  "mfisher87",
+  "ml-devops-tutorial",
+  "nifty",
+  "nifty-tools",
+  "opendata-airflow-tutorial",
+  "ponio",
+  "prototype-jupytergis-eventfeed",
+  "py-cookiecutter",
+  "py-tools",
+  "pylbm",
+  "pylbm-loic",
+  "pyls-memestra",
+  "pytools",
+  "qhub-onprem",
+  "quansight-writers-workshop",
+  "roman-numerals-webservice",
+  "samurai-fr",
+  "satcamp",
+  "schemata",
+  "snow-today-webapp-server",
+  "spatial-ops",
+  "sphinx-multitoc-numbering",
+  "splinart",
+  "splinart-2025",
+  "splinart-lg-2026",
+  "splinart2",
+  "splinart3",
+  "writingdocssucks",
+  "wtypes",
+  "xeus-cookiecutter",
+  "xeus-runner",
+  "zcode",
+  "zgraph"
  ]
 }
