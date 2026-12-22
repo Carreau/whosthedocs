@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-22",
- "pending_requests": 66,
+ "pending_requests": 16,
  "projects": [
   {
    "slug": "binderhub",
@@ -45,7 +45,9 @@
    "created": "2025-08-21",
    "modified": "2025-09-16",
    "last_build": {
-    "pending": true
+    "date": "2026-12-07",
+    "success": true,
+    "count": 82
    },
    "admins": [
     "manics"
@@ -66,7 +68,9 @@
    "created": "2022-04-29",
    "modified": "2022-04-29",
    "last_build": {
-    "pending": true
+    "date": "2022-05-03",
+    "success": true,
+    "count": 15
    },
    "admins": [
     "choldgraf"
@@ -87,7 +91,9 @@
    "created": "2020-10-08",
    "modified": "2025-01-21",
    "last_build": {
-    "pending": true
+    "date": "2026-11-10",
+    "success": true,
+    "count": 57
    },
    "admins": [
     "AakashGfude",
@@ -114,7 +120,9 @@
    "created": "2026-03-09",
    "modified": "2026-03-26",
    "last_build": {
-    "pending": true
+    "date": "2026-12-14",
+    "success": true,
+    "count": 206
    },
    "admins": [
     "Darshan808",
@@ -216,7 +224,9 @@
    "created": "2020-04-25",
    "modified": "2025-12-26",
    "last_build": {
-    "pending": true
+    "date": "2026-12-01",
+    "success": true,
+    "count": 95
    },
    "admins": [
     "choldgraf",
@@ -238,7 +248,9 @@
    "created": "2022-07-04",
    "modified": "2022-07-04",
    "last_build": {
-    "pending": true
+    "date": "2026-12-20",
+    "success": true,
+    "count": 131
    },
    "admins": [
     "blink1073"
@@ -285,7 +297,9 @@
    "created": "2019-07-11",
    "modified": "2026-11-28",
    "last_build": {
-    "pending": true
+    "date": "2019-11-18",
+    "success": true,
+    "count": 17
    },
    "admins": [
     "jasongrout"
@@ -306,7 +320,9 @@
    "created": "2016-11-06",
    "modified": "2026-06-17",
    "last_build": {
-    "pending": true
+    "date": "2017-07-19",
+    "success": true,
+    "count": 18
    },
    "admins": [
     "carreau",
@@ -423,7 +439,9 @@
    "created": "2021-05-21",
    "modified": "2022-08-10",
    "last_build": {
-    "pending": true
+    "date": "2026-11-18",
+    "success": true,
+    "count": 79
    },
    "admins": [
     "blink1073",
@@ -476,7 +494,9 @@
    "created": "2026-10-20",
    "modified": "2026-10-20",
    "last_build": {
-    "pending": true
+    "date": "2026-12-22",
+    "success": true,
+    "count": 77
    },
    "admins": [
     "brichet",
@@ -498,7 +518,9 @@
    "created": "2017-04-27",
    "modified": "2025-01-21",
    "last_build": {
-    "pending": true
+    "date": "2017-07-30",
+    "success": true,
+    "count": 40
    },
    "admins": [
     "ellisonbg",
@@ -570,7 +592,9 @@
    "created": "2024-08-14",
    "modified": "2024-08-14",
    "last_build": {
-    "pending": true
+    "date": "2026-12-22",
+    "success": true,
+    "count": 631
    },
    "admins": [
     "brichet",
@@ -622,7 +646,9 @@
    "created": "2025-12-10",
    "modified": "2026-11-28",
    "last_build": {
-    "pending": true
+    "date": "2026-12-18",
+    "success": true,
+    "count": 121
    },
    "admins": [
     "RRosio",
@@ -850,7 +876,9 @@
    "created": "2015-12-11",
    "modified": "2022-07-11",
    "last_build": {
-    "pending": true
+    "date": "2017-08-19",
+    "success": true,
+    "count": 6
    },
    "admins": [
     "carreau"
@@ -871,7 +899,9 @@
    "created": "2021-11-25",
    "modified": "2026-07-17",
    "last_build": {
-    "pending": true
+    "date": "2026-12-15",
+    "success": true,
+    "count": 90
    },
    "admins": [
     "choldgraf"
@@ -920,7 +950,9 @@
    "created": "2019-08-11",
    "modified": "2019-08-11",
    "last_build": {
-    "pending": true
+    "date": "2026-11-20",
+    "success": true,
+    "count": 215
    },
    "admins": [
     "carreau",
@@ -974,7 +1006,9 @@
    "created": "2023-12-06",
    "modified": "2023-12-06",
    "last_build": {
-    "pending": true
+    "date": "2024-10-23",
+    "success": true,
+    "count": 8
    },
    "admins": [
     "ivanov"
@@ -1054,7 +1088,9 @@
    "created": "2022-01-20",
    "modified": "2022-01-20",
    "last_build": {
-    "pending": true
+    "date": "2024-02-21",
+    "success": false,
+    "count": 15
    },
    "admins": [
     "SylvainCorlay",
@@ -1079,7 +1115,9 @@
    "created": "2019-11-02",
    "modified": "2019-11-02",
    "last_build": {
-    "pending": true
+    "date": "2026-11-20",
+    "success": true,
+    "count": 185
    },
    "admins": [
     "carreau",
@@ -1133,7 +1171,9 @@
    "created": "2020-07-06",
    "modified": "2020-07-06",
    "last_build": {
-    "pending": true
+    "date": "2026-11-20",
+    "success": true,
+    "count": 159
    },
    "admins": [
     "parente"
@@ -1256,7 +1296,9 @@
    "created": "2022-01-13",
    "modified": "2022-01-13",
    "last_build": {
-    "pending": true
+    "date": "2026-10-20",
+    "success": true,
+    "count": 25
    },
    "admins": [
     "JXu",
@@ -1312,7 +1354,9 @@
    "created": "2023-10-16",
    "modified": "2023-10-16",
    "last_build": {
-    "pending": true
+    "date": "2026-08-31",
+    "success": true,
+    "count": 16
    },
    "admins": [
     "ibdafna",
@@ -1364,7 +1408,9 @@
    "created": "2016-05-24",
    "modified": "2025-01-21",
    "last_build": {
-    "pending": true
+    "date": "2017-11-06",
+    "success": true,
+    "count": 7
    },
    "admins": [
     "willingc"
@@ -1434,7 +1480,9 @@
    "created": "2025-09-18",
    "modified": "2026-12-08",
    "last_build": {
-    "pending": true
+    "date": "2026-04-06",
+    "success": true,
+    "count": 83
    },
    "admins": [
     "RRosio",
@@ -1546,7 +1594,9 @@
    "created": "2023-06-20",
    "modified": "2023-06-20",
    "last_build": {
-    "pending": true
+    "date": "2026-12-16",
+    "success": true,
+    "count": 92
    },
    "admins": [
     "GeorgianaElena",
@@ -1572,7 +1622,9 @@
    "created": "2019-07-16",
    "modified": "2026-04-16",
    "last_build": {
-    "pending": true
+    "date": "2026-12-01",
+    "success": true,
+    "count": 19
    },
    "admins": [
     "choldgraf",
@@ -1626,7 +1678,9 @@
    "created": "2019-07-16",
    "modified": "2025-01-21",
    "last_build": {
-    "pending": true
+    "date": "2019-07-16",
+    "success": true,
+    "count": 1
    },
    "admins": [
     "choldgraf",
@@ -1649,7 +1703,9 @@
    "created": "2022-12-12",
    "modified": "2023-01-10",
    "last_build": {
-    "pending": true
+    "date": "2026-11-23",
+    "success": false,
+    "count": 41
    },
    "admins": [
     "GeorgianaElena",
@@ -1675,7 +1731,9 @@
    "created": "2022-12-21",
    "modified": "2023-01-31",
    "last_build": {
-    "pending": true
+    "date": "2025-05-15",
+    "success": true,
+    "count": 31
    },
    "admins": [
     "choldgraf",
@@ -1728,7 +1786,9 @@
    "created": "2025-12-02",
    "modified": "2025-12-02",
    "last_build": {
-    "pending": true
+    "date": "2025-12-06",
+    "success": true,
+    "count": 14
    },
    "admins": [
     "minrk"
@@ -1827,7 +1887,9 @@
    "created": "2026-08-13",
    "modified": "2026-08-19",
    "last_build": {
-    "pending": true
+    "date": "2026-12-01",
+    "success": true,
+    "count": 8
    },
    "admins": [
     "choldgraf",
@@ -1939,7 +2001,9 @@
    "created": "2022-08-05",
    "modified": "2026-12-08",
    "last_build": {
-    "pending": true
+    "date": "2026-12-10",
+    "success": true,
+    "count": 230
    },
    "admins": [
     "jasongrout",
@@ -2038,7 +2102,9 @@
    "created": "2022-07-05",
    "modified": "2026-12-08",
    "last_build": {
-    "pending": true
+    "date": "2026-12-08",
+    "success": true,
+    "count": 42
    },
    "admins": [
     "blink1073",
@@ -2089,7 +2155,9 @@
    "created": "2025-12-04",
    "modified": "2026-11-24",
    "last_build": {
-    "pending": true
+    "date": "2026-11-24",
+    "success": true,
+    "count": 299
    },
    "admins": [
     "brichet",
@@ -2111,7 +2179,9 @@
    "created": "2025-12-03",
    "modified": "2025-12-03",
    "last_build": {
-    "pending": true
+    "date": "2026-10-10",
+    "success": true,
+    "count": 20
    },
    "admins": [
     "jtpio"
@@ -2132,7 +2202,9 @@
    "created": "2023-01-25",
    "modified": "2023-01-25",
    "last_build": {
-    "pending": true
+    "date": "2025-02-26",
+    "success": false,
+    "count": 21
    },
    "admins": [
     "jmabille",
@@ -2154,7 +2226,9 @@
    "created": "2023-01-20",
    "modified": "2026-12-09",
    "last_build": {
-    "pending": true
+    "date": "2026-12-09",
+    "success": true,
+    "count": 31
    },
    "admins": [
     "jasongrout",
@@ -2227,7 +2301,9 @@
    "created": "2025-09-25",
    "modified": "2026-12-09",
    "last_build": {
-    "pending": true
+    "date": "2026-12-17",
+    "success": true,
+    "count": 147
    },
    "admins": [
     "ianthomas23",
@@ -2250,7 +2326,9 @@
    "created": "2024-01-26",
    "modified": "2025-10-16",
    "last_build": {
-    "pending": true
+    "date": "2026-12-21",
+    "success": true,
+    "count": 437
    },
    "admins": [
     "jtpio",
@@ -2296,7 +2374,9 @@
    "created": "2022-05-25",
    "modified": "2022-05-25",
    "last_build": {
-    "pending": true
+    "date": "2025-03-13",
+    "success": true,
+    "count": 17
    },
    "admins": [
     "blink1073",
@@ -2320,7 +2400,9 @@
    "created": "2023-09-07",
    "modified": "2023-09-11",
    "last_build": {
-    "pending": true
+    "date": "2026-12-22",
+    "success": true,
+    "count": 54
    },
    "admins": [
     "brichet"
@@ -2423,7 +2505,9 @@
    "created": "2020-02-12",
    "modified": "2020-06-23",
    "last_build": {
-    "pending": true
+    "date": "2020-02-13",
+    "success": true,
+    "count": 7
    },
    "admins": [
     "choldgraf"
@@ -2468,7 +2552,9 @@
    "created": "2020-03-05",
    "modified": "2020-03-07",
    "last_build": {
-    "pending": true
+    "date": "2020-08-06",
+    "success": false,
+    "count": 61
    },
    "admins": [
     "cjsewell"
@@ -2489,7 +2575,9 @@
    "created": "2017-08-18",
    "modified": "2020-05-26",
    "last_build": {
-    "pending": true
+    "date": "2026-12-17",
+    "success": true,
+    "count": 260
    },
    "admins": [
     "betatim",
@@ -2540,7 +2628,9 @@
    "created": "2022-09-24",
    "modified": "2023-06-15",
    "last_build": {
-    "pending": true
+    "date": "2026-03-22",
+    "success": false,
+    "count": 47
    },
    "admins": [
     "choldgraf",
@@ -2616,7 +2706,9 @@
    "created": "2024-03-14",
    "modified": "2025-12-10",
    "last_build": {
-    "pending": true
+    "date": "2025-12-10",
+    "success": false,
+    "count": 678
    },
    "admins": [
     "choldgraf",
@@ -2905,7 +2997,9 @@
    "created": "2020-11-10",
    "modified": "2020-11-10",
    "last_build": {
-    "pending": true
+    "date": "2025-10-16",
+    "success": true,
+    "count": 130
    },
    "admins": [
     "zsailer"
@@ -2926,7 +3020,9 @@
    "created": "2023-01-14",
    "modified": "2023-01-14",
    "last_build": {
-    "pending": true
+    "date": "2026-12-07",
+    "success": true,
+    "count": 78
    },
    "admins": [
     "GeorgianaElena",
@@ -3032,7 +3128,9 @@
    "created": "2021-06-25",
    "modified": "2021-06-25",
    "last_build": {
-    "pending": true
+    "date": "2026-12-21",
+    "success": false,
+    "count": 260
    },
    "admins": [
     "cjsewell"
@@ -3076,7 +3174,9 @@
    "created": "2026-11-17",
    "modified": "2026-11-17",
    "last_build": {
-    "pending": true
+    "date": "2026-12-21",
+    "success": true,
+    "count": 39
    },
    "admins": [
     "jarrodmillman",
