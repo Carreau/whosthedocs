@@ -2,7 +2,7 @@
 
 _Generated 2026-12-22 by `rtd_inventory.py` from public RTD data, certificate-transparency logs and DNS. Raw data: `data/rtd.json`._
 
-**Partial crawl:** 92 Read the Docs requests are still pending; the hourly job will keep filling this in.
+**Partial crawl:** 66 Read the Docs requests are still pending; the hourly job will keep filling this in.
 
 ## Who to ask
 
@@ -51,6 +51,7 @@ RTD admins ranked by how many in-scope projects they can administer (RTD usernam
 | [vidartf](https://app.readthedocs.org/profiles/vidartf/) | 3 | jupyter-server-team-compass, nbdime, pythreejs |
 | [jhamrick](https://app.readthedocs.org/profiles/jhamrick/) | 3 | jupyterhub-deploy-teaching, nbconvert, nbgrader |
 | [jcrist](https://app.readthedocs.org/profiles/jcrist/) | 3 | jupyterhub-kerberosauthenticator, jupyterhub-on-hadoop, jupyterhub-yarnspawner |
+| [AakashGfude](https://app.readthedocs.org/profiles/AakashGfude/) | 2 | ebp-sphinx-exercise, sphinx-multitoc-numbering |
 | [agoose77](https://app.readthedocs.org/profiles/agoose77/) | 2 | ebp-sphinx-exercise, jupyter-book |
 | [najuzilu](https://app.readthedocs.org/profiles/najuzilu/) | 2 | ebp-sphinx-exercise, sphinx-proof |
 | [gnestor](https://app.readthedocs.org/profiles/gnestor/) | 2 | ipywidgets, jupyter-notebook |
@@ -64,7 +65,6 @@ RTD admins ranked by how many in-scope projects they can administer (RTD usernam
 | [goanpeca](https://app.readthedocs.org/profiles/goanpeca/) | 2 | jupyterlab-benchmarks, jupyterlab-rtc |
 | [mpacer](https://app.readthedocs.org/profiles/mpacer/) | 2 | jupyterlab-benchmarks, repo2docker |
 | [bsipocz](https://app.readthedocs.org/profiles/bsipocz/) | 2 | myst-nb, sphinx-book-theme |
-| [AakashGfude](https://app.readthedocs.org/profiles/AakashGfude/) | 1 | ebp-sphinx-exercise |
 | [Darshan808](https://app.readthedocs.org/profiles/Darshan808/) | 1 | eslint-plugin |
 | [pi](https://app.readthedocs.org/profiles/pi/) | 1 | ipython |
 | [pbugnion](https://app.readthedocs.org/profiles/pbugnion/) | 1 | ipywidgets |
@@ -99,11 +99,11 @@ RTD admins ranked by how many in-scope projects they can administer (RTD usernam
 | [marimeireles](https://app.readthedocs.org/profiles/marimeireles/) | 1 | xeus-sql |
 | [gouarin](https://app.readthedocs.org/profiles/gouarin/) | 1 | xhale |
 
-## Projects with a single admin (27)
+## Projects with a single admin (28)
 
-`chartpress` (manics), `ebp-sphinx-examples` (choldgraf), `executablebooks-team-compass` (choldgraf), `hatch-jupyter-builder` (blink1073), `ipymidicontrols` (jasongrout), `jupyter-drive` (carreau), `jupyter-enhancement-proposals` (choldgraf), `jupyter-foundations-and-standards` (ivanov), `jupyter-ru-ru` (parente), `jupyter-scheduler` (dlqqq), `jupyter-server-fileid` (dlqqq), `jupyter-sphinx-theme` (willingc), `jupyterhub-the-hard-way` (minrk), `jupyterlite-javascript-kernel` (jtpio), `litegitpuller` (brichet), `markup-test-cases` (choldgraf), `mistletoe-ebp` (cjsewell), `pytest-jupyter` (zsailer), `rst-to-myst` (cjsewell), `scipy-ipython` (kevinaloys), `sphinx-comments` (choldgraf), `sphinx-conditional-asset` (choldgraf), `sphinx-jupyterbook-latex` (mmcky), `ui-profiler` (krassowski), `voila-gridstack` (hbcarlos), `xeus-sqlite` (jmabille), `xeus-zmq` (jmabille)
+`chartpress` (manics), `ebp-sphinx-examples` (choldgraf), `executablebooks-team-compass` (choldgraf), `hatch-jupyter-builder` (blink1073), `ipymidicontrols` (jasongrout), `jupyter-drive` (carreau), `jupyter-enhancement-proposals` (choldgraf), `jupyter-foundations-and-standards` (ivanov), `jupyter-ru-ru` (parente), `jupyter-scheduler` (dlqqq), `jupyter-server-fileid` (dlqqq), `jupyter-sphinx-theme` (willingc), `jupyterhub-the-hard-way` (minrk), `jupyterlite-javascript-kernel` (jtpio), `litegitpuller` (brichet), `markup-test-cases` (choldgraf), `mistletoe-ebp` (cjsewell), `pytest-jupyter` (zsailer), `rst-to-myst` (cjsewell), `scipy-ipython` (kevinaloys), `sphinx-comments` (choldgraf), `sphinx-conditional-asset` (choldgraf), `sphinx-jupyterbook-latex` (mmcky), `sphinx-multitoc-numbering` (AakashGfude), `ui-profiler` (krassowski), `voila-gridstack` (hbcarlos), `xeus-sqlite` (jmabille), `xeus-zmq` (jmabille)
 
-## Projects (160)
+## Projects (161)
 
 | project | docs | repo | admins | last build | in scope because |
 |---|---|---|---|---|---|
@@ -236,6 +236,7 @@ RTD admins ranked by how many in-scope projects they can administer (RTD usernam
 | [sphinx-design](https://app.readthedocs.org/projects/sphinx-design/) | [sphinx-design.readthedocs.io](https://sphinx-design.readthedocs.io/en/latest/) | executablebooks/sphinx-design | choldgraf, cjsewell | 2026-12-15 | repo:executablebooks/sphinx-design |
 | [sphinx-external-toc](https://app.readthedocs.org/projects/sphinx-external-toc/) | [sphinx-external-toc.readthedocs.io](https://sphinx-external-toc.readthedocs.io/en/latest/) | executablebooks/sphinx-external-toc | cjsewell, ebp-bot | 2026-12-14 | repo:executablebooks/sphinx-external-toc |
 | [sphinx-jupyterbook-latex](https://app.readthedocs.org/projects/sphinx-jupyterbook-latex/) | [sphinx-jupyterbook-latex.readthedocs.io](https://sphinx-jupyterbook-latex.readthedocs.io/en/latest/) | executablebooks/sphinx-jupyterbook-latex | mmcky | 2023-12-11 | repo:executablebooks/sphinx-jupyterbook-latex |
+| [sphinx-multitoc-numbering](https://app.readthedocs.org/projects/sphinx-multitoc-numbering/) | [sphinx-multitoc-numbering.readthedocs.io](https://sphinx-multitoc-numbering.readthedocs.io/en/latest/) | executablebooks/sphinx-multitoc-numbering | AakashGfude | pending | repo:executablebooks/sphinx-multitoc-numbering |
 | [sphinx-panels](https://app.readthedocs.org/projects/sphinx-panels/) | [sphinx-panels.readthedocs.io](https://sphinx-panels.readthedocs.io/en/latest/) | executablebooks/sphinx-panels | cjsewell, ebp-bot | 2026-06-12 ✗ | repo:executablebooks/sphinx-panels |
 | [sphinx-proof](https://app.readthedocs.org/projects/sphinx-proof/) | [sphinx-proof.readthedocs.io](https://sphinx-proof.readthedocs.io/en/latest/) | executablebooks/sphinx-proof | choldgraf, cjsewell, ebp-bot, mmcky, najuzilu | 2026-11-11 | repo:executablebooks/sphinx-proof |
 | [sphinx-tabs](https://app.readthedocs.org/projects/sphinx-tabs/) | [sphinx-tabs.readthedocs.io](https://sphinx-tabs.readthedocs.io/en/latest/) | executablebooks/sphinx-tabs | cjsewell, ebp-bot | 2026-12-14 | repo:executablebooks/sphinx-tabs |

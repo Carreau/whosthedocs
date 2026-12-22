@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-22",
- "pending_requests": 92,
+ "pending_requests": 66,
  "projects": [
   {
    "slug": "binderhub",
@@ -3251,6 +3251,27 @@
    "rtd_home": "https://app.readthedocs.org/projects/sphinx-jupyterbook-latex/"
   },
   {
+   "slug": "sphinx-multitoc-numbering",
+   "name": "sphinx-multitoc-numbering",
+   "why": "repo:executablebooks/sphinx-multitoc-numbering",
+   "repo": "https://github.com/executablebooks/sphinx-multitoc-numbering",
+   "docs_url": "https://sphinx-multitoc-numbering.readthedocs.io/en/latest/",
+   "canonical_host": "sphinx-multitoc-numbering.readthedocs.io",
+   "custom_domains_seen": [],
+   "translation_of": null,
+   "subproject_of": null,
+   "language": "en",
+   "created": "2020-09-30",
+   "modified": "2020-09-30",
+   "last_build": {
+    "pending": true
+   },
+   "admins": [
+    "AakashGfude"
+   ],
+   "rtd_home": "https://app.readthedocs.org/projects/sphinx-multitoc-numbering/"
+  },
+  {
    "slug": "sphinx-panels",
    "name": "sphinx-panels",
    "why": "repo:executablebooks/sphinx-panels",
@@ -4759,33 +4780,31 @@
   "roman-numerals-webservice": "pre-filter: docs link derthorsten/roman_numerals_webservice, rtfd/sphinx_rtd_theme",
   "samurai-fr": "pre-filter: docs link hpc-maths/samurai, pradyunsg/furo",
   "schemata": "pre-filter: docs link deathbeds/schemata, readthedocs/sphinx_rtd_theme",
-  "snow-today-webapp-server": "pre-filter: docs link nsidc/snow-today-webapp-server, quarto-dev/quarto-cli"
+  "snow-today-webapp-server": "pre-filter: docs link nsidc/snow-today-webapp-server, quarto-dev/quarto-cli",
+  "spatial-ops": "pre-filter: docs link derthorsten/spatial_ops, rtfd/sphinx_rtd_theme",
+  "splinart-lg-2026": "pre-filter: no docs published",
+  "splinart2": "pre-filter: no docs published",
+  "splinart3": "pre-filter: no docs published",
+  "writingdocssucks": "pre-filter: docs link quansight/quirkshop-docs",
+  "wtypes": "pre-filter: docs link deathbeds/wtypes, rtfd/sphinx_rtd_theme",
+  "zcode": "pre-filter: docs link gouarin/zcode, snide/sphinx_rtd_theme",
+  "zgraph": "pre-filter: docs link derthorsten/zgraph, snide/sphinx_rtd_theme",
+  "autodoc-directory-structure": "https://github.com/SchmidtDSE/autodoc-directory-structure.git",
+  "geojupyter": "https://github.com/geojupyter/geojupyter.org.git",
+  "geojupyter-events": "https://github.com/geojupyter/events.geojupyter.org.git",
+  "geojupyter-initiatives": "https://github.com/geojupyter/initiatives.git",
+  "geojupyter-team-compass": "https://github.com/geojupyter/team-compass.git",
+  "geojupyter-workshop-csdms2025": "https://github.com/geojupyter/workshop-csdms2025.git",
+  "geojupyter-workshop-open-source-geospatial": "https://github.com/geojupyter/workshop-open-source-geospatial.git",
+  "jupyter-geoagent": "https://github.com/geojupyter/jupyter-geoagent.git",
+  "jupyter-xarray-tiler": "https://github.com/mfisher87/jupyter-xarray-tiler.git",
+  "jupyterlab-acp": "https://github.com/SchmidtDSE/jupyter-sidekick.git",
+  "prototype-jupytergis-eventfeed": "https://github.com/geojupyter/prototype-jupytergis-eventfeed.git",
+  "satcamp": "https://github.com/satcamp/SatCamp-website.git",
+  "splinart": "https://github.com/gouarin/splinart",
+  "splinart-2025": "https://github.com/gouarin/splinart-2025.git",
+  "xeus-cookiecutter": "https://github.com/DerThorsten/xeus-cookiecutter",
+  "xeus-runner": "https://github.com/xeus-runner/xeus-runner.git"
  },
- "pending_slugs": [
-  "autodoc-directory-structure",
-  "geojupyter",
-  "geojupyter-events",
-  "geojupyter-initiatives",
-  "geojupyter-team-compass",
-  "geojupyter-workshop-csdms2025",
-  "geojupyter-workshop-open-source-geospatial",
-  "jupyter-geoagent",
-  "jupyter-xarray-tiler",
-  "jupyterlab-acp",
-  "prototype-jupytergis-eventfeed",
-  "satcamp",
-  "spatial-ops",
-  "sphinx-multitoc-numbering",
-  "splinart",
-  "splinart-2025",
-  "splinart-lg-2026",
-  "splinart2",
-  "splinart3",
-  "writingdocssucks",
-  "wtypes",
-  "xeus-cookiecutter",
-  "xeus-runner",
-  "zcode",
-  "zgraph"
- ]
+ "pending_slugs": []
 }
