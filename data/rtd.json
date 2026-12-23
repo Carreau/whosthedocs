@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22",
- "pending_requests": 16,
+ "generated": "2026-12-23",
+ "pending_requests": 0,
  "projects": [
   {
    "slug": "binderhub",
@@ -3247,7 +3247,9 @@
    "created": "2020-10-25",
    "modified": "2020-10-25",
    "last_build": {
-    "pending": true
+    "date": "2020-10-25",
+    "success": true,
+    "count": 7
    },
    "admins": [
     "choldgraf"
@@ -3364,7 +3366,9 @@
    "created": "2020-09-30",
    "modified": "2020-09-30",
    "last_build": {
-    "pending": true
+    "date": "2021-03-15",
+    "success": true,
+    "count": 19
    },
    "admins": [
     "AakashGfude"
@@ -3510,7 +3514,9 @@
    "created": "2014-10-06",
    "modified": "2025-01-21",
    "last_build": {
-    "pending": true
+    "date": "2026-12-17",
+    "success": true,
+    "count": 147
    },
    "admins": [
     "blink1073",
@@ -3533,7 +3539,9 @@
    "created": "2015-02-02",
    "modified": "2021-05-17",
    "last_build": {
-    "pending": true
+    "date": "2026-09-15",
+    "success": true,
+    "count": 69
    },
    "admins": [
     "carreau",
@@ -3669,7 +3677,9 @@
    "created": "2022-03-03",
    "modified": "2026-12-08",
    "last_build": {
-    "pending": true
+    "date": "2026-12-15",
+    "success": true,
+    "count": 132
    },
    "admins": [
     "bollwyvl",
@@ -3693,7 +3703,9 @@
    "created": "2022-12-18",
    "modified": "2022-12-18",
    "last_build": {
-    "pending": true
+    "date": "2026-07-03",
+    "success": true,
+    "count": 85
    },
    "admins": [
     "krassowski"
@@ -3714,7 +3726,9 @@
    "created": "2023-03-09",
    "modified": "2023-03-09",
    "last_build": {
-    "pending": true
+    "date": "2026-12-17",
+    "success": true,
+    "count": 139
    },
    "admins": [
     "jtpio",
@@ -3835,7 +3849,9 @@
    "created": "2021-09-07",
    "modified": "2023-11-21",
    "last_build": {
-    "pending": true
+    "date": "2026-12-16",
+    "success": true,
+    "count": 64
    },
    "admins": [
     "DerThorsten",
@@ -3857,7 +3873,9 @@
    "created": "2022-10-03",
    "modified": "2022-10-13",
    "last_build": {
-    "pending": true
+    "date": "2026-12-18",
+    "success": true,
+    "count": 81
    },
    "admins": [
     "AntoinePrv",
@@ -3903,7 +3921,9 @@
    "created": "2022-05-11",
    "modified": "2022-05-11",
    "last_build": {
-    "pending": true
+    "date": "2024-01-15",
+    "success": true,
+    "count": 190
    },
    "admins": [
     "jtpio",
@@ -3925,7 +3945,9 @@
    "created": "2024-07-10",
    "modified": "2026-12-05",
    "last_build": {
-    "pending": true
+    "date": "2026-12-05",
+    "success": false,
+    "count": 39
    },
    "admins": [
     "SylvainCorlay",
@@ -3947,7 +3969,9 @@
    "created": "2020-12-23",
    "modified": "2023-11-21",
    "last_build": {
-    "pending": true
+    "date": "2026-12-16",
+    "success": true,
+    "count": 33
    },
    "admins": [
     "jmabille",
@@ -4015,7 +4039,9 @@
    "created": "2018-04-22",
    "modified": "2020-01-10",
    "last_build": {
-    "pending": true
+    "date": "2021-03-18",
+    "success": true,
+    "count": 20
    },
    "admins": [
     "SylvainCorlay",
@@ -4039,7 +4065,9 @@
    "created": "2018-04-20",
    "modified": "2026-03-06",
    "last_build": {
-    "pending": true
+    "date": "2026-11-13",
+    "success": true,
+    "count": 118
    },
    "admins": [
     "SylvainCorlay",
@@ -4062,7 +4090,9 @@
    "created": "2017-01-14",
    "modified": "2020-01-10",
    "last_build": {
-    "pending": true
+    "date": "2021-04-13",
+    "success": true,
+    "count": 151
    },
    "admins": [
     "SylvainCorlay",
@@ -4084,7 +4114,9 @@
    "created": "2018-04-20",
    "modified": "2026-01-15",
    "last_build": {
-    "pending": true
+    "date": "2026-12-16",
+    "success": true,
+    "count": 181
    },
    "admins": [
     "SylvainCorlay",
